@@ -30,6 +30,7 @@ relevance_sheet.py       sheet for the hand-judged relevance
 relevance_analysis.py    summary of the relevance labels
 error_sheet.py           sheet for the hand categorisation of errors
 error_batches.py         blinded batches for labelling errors
+expand_corpus.py         19 more journals and cited papers from any journal
 controls.py              random and cited papers as control contexts
 token_scores.py          log-probability of every result token
 paper_tables.py          all tables of the report
@@ -82,6 +83,7 @@ python prompted.py --model galactica --split dev
 python evaluate.py --split dev            # all tables, from the saved runs
 python retrieval_quality.py --split dev
 python controls.py                        # then scoring.py with --retriever random or cited
+python expand_corpus.py refs              # then journals, then rank; scoring.py with --retriever cited_any, bm25_multi or medcpt_multi
 python token_scores.py --model galactica --model_path PATH_TO_4BIT_MODEL
 python paper_tables.py                    # report tables, after evaluate.py and retrieval_quality.py with --split test
 python figure_method.py
@@ -102,18 +104,21 @@ Test accuracy (%) with five retrieved abstracts, mean over the three query varia
 | MedCPT, time-restricted | 80.8 | 73.7 | 81.3 |
 | MedCPT + reranking, time-restricted | 79.7 | 75.5 | 81.2 |
 | Earlier papers cited by the test article (control) | 81.0 | 76.0 | 84.0 |
+| BM25, 20 journals, time-restricted | 77.8 | 76.2 | 82.0 |
+| MedCPT, 20 journals, time-restricted | 78.0 | 75.8 | 82.7 |
+| Earlier cited papers from any journal (control) | 80.0 | 75.0 | 83.0 |
 | BM25, all documents except the test article | 78.5 | 75.8 | 82.3 |
 | MedCPT, all documents except the test article | 80.0 | 74.0 | 81.7 |
 | BM25, all documents | 93.0 | 90.5 | 90.3 |
 | MedCPT, all documents | 94.2 | 89.3 | 90.0 |
 
-Retrieved earlier abstracts do not improve accuracy, and random ones do about as well. The large rise with all documents comes from the test article itself. Later papers are seldom retrieved, so their effect is not well tested.
+Retrieved earlier abstracts do not reliably improve accuracy, with one journal or with 20, and random ones do about as well. The large rise with all documents comes from the test article itself. Later papers are seldom retrieved, so their effect is not well tested.
 
 ## Changes from the proposal
 
 - Pythia-6.9B replaces Llama-2-7B, whose weights need manual approval. Pythia was trained on the Pile (released in December 2020), before any test article was published. Llama-2-7B is still reported in the released baselines below.
 
-- Mistral-7B-v0.1, two control contexts and token-level scores were added. BrainGPT was not run.
+- Mistral-7B-v0.1, two control contexts, a corpus of 20 journals and token-level scores were added. BrainGPT was not run.
 - All 100 development articles are also in the test set (with other altered versions, except 8 items), so the development set is not independent. The main results are also reported on the 100 test items outside it, and errors are pooled over the two models on the test set only.
 - Relevance and error categories are first labelled by a language model (`outputs/relevance_llm.csv`); human labels are future work.
 
@@ -143,7 +148,7 @@ python released_baselines.py --brainbench_dir brainbench_experiments
 | 9-10 | Test runs, query variants, leakage conditions, ablations, retrieval quality, calibration | Done |
 | 11 | Relevance and change-type labels; error analysis; code package | LLM labels done; human labels and evidence labels open |
 | 12 | Control contexts, third model, token-level analysis | Done |
-| 12 | Final report | Second draft |
+| 12 | Final report | Third draft |
 
 ## Licences
 
