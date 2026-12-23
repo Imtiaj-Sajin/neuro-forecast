@@ -1,0 +1,251 @@
+item,pmid,relevance,reason,judge
+test-2,33046556,1,"Vascular dysfunction-tau links in AD; imaging, no endothelial transcriptomics",a
+test-2,22593075,0,BDNF genotype and resting blood flow in healthy adults,a
+test-2,28069927,0,Acetylcholine and neurovascular coupling in rat barrel cortex,a
+test-2,36180225,0,Entorhinal neuron size in SuperAgers; no vascular or endothelial data,a
+test-2,25632151,0,Cingulate thickness and von Economo neurons in SuperAgers,a
+test-9,31685648,1,Fetal functional connectome organization; not thalamic subdivisions,a
+test-9,31152123,0,"Lifespan gray matter covariance networks, not perinatal thalamus",a
+test-9,26156987,1,Adult pulvinar organization and connectivity; no developmental data,a
+test-9,36323525,1,Fetal cortical morphology gradients over similar ages; not thalamus,a
+test-9,24990927,2,Thalamocortical connectivity development from neonates to two years by network,a
+test-43,25164672,0,GABAergic hippocamposeptal projection responses in septal cells,a
+test-43,33926994,1,"Review of cholinergic presynaptic inhibition at Schaffer collaterals, not CA3 excitability",a
+test-43,21917800,0,CA1 logic-like responses to dentate stimulation; no cholinergic modulation,a
+test-43,22496562,1,CA3 assembly gamma output in vivo; no cholinergic or intrinsic plasticity,a
+test-43,30076213,1,"Acute muscarinic effects on CA1 gamma selectivity, not chronic CA3 plasticity",a
+test-49,35387870,1,PVT oxytocin-receptor neurons and feeding; no opioid effects,a
+test-49,22131433,1,"Mu-opioid inhibition of RMTg neurons and GABA output, not PVT",a
+test-49,36414010,1,"Opioid presynaptic inhibition of GABA inputs in PAG, not PVT",a
+test-49,32601247,1,"Mu-opioid suppression of GABA transmission in orbitofrontal cortex, not PVT",a
+test-49,26180204,1,"Morphine withdrawal effects on tVTA-VTA circuit, not PVT opioid receptors",a
+test-51,28087766,0,5-HT and glutamate cotransmission in amygdala; no SSRI pharmacokinetics,a
+test-51,23136413,1,Dendritic serotonin release with fluoxetine sensitivity; no drug entry data,a
+test-51,23152619,1,"Acute fluoxetine effects on human cortical synapses, not subcellular drug kinetics",a
+test-51,24381289,1,5-HT1A internalization related to SSRI delay; not SSRI pharmacokinetics,a
+test-51,24790205,1,SERT export from ER and axonal targeting; no SSRI measurements,a
+test-56,35610051,0,"Cortico-cerebellar coherence after stroke, not Parkinson's rehabilitation",a
+test-56,22072682,1,fMRI neurofeedback training improves PD motor function; no neurovascular coupling,a
+test-56,22357863,1,STN stimulation alters learning-related blood flow in PD; not rehabilitation,a
+test-56,32284339,0,Beta-burst neurofeedback in healthy volunteers,a
+test-56,28154150,0,Cross-education of limb training in healthy people,a
+test-57,26558781,1,Molecular glioblastoma subtypes; no MRI-microscopy correlation,a
+test-57,21832190,0,Healthy cortical myelin mapping with T1w/T2w MRI,a
+test-57,28607172,1,Glioma microtubes and brain colonization in mice; no MRI signatures,a
+test-57,35318284,0,"Frontotemporal degeneration histopathology networks, not tumors",a
+test-57,23152594,0,T1 and tonotopic mapping of healthy auditory cortex,a
+test-77,33067364,0,EEG representation of familiar network members' faces; no live interaction,a
+test-77,22539858,1,Prior live interaction increases motor resonance; no virtual or interbrain comparison,a
+test-77,28630255,1,Marmoset frontal activity during vocal turn-taking; not human interbrain coherence,a
+test-77,36280263,0,"Perceiving social interaction in animated shapes, not interacting",a
+test-77,22745503,0,Striatal response to sharing rewards with friends,a
+test-123,21389215,0,Bimanual tactile suppression in monkey cortex; no electrical stimulation,a
+test-123,33737456,0,Transcranial noise stimulation lowers motor threshold; no single-neuron spiking,a
+test-123,23136430,1,"Two-site V1 microstimulation, but behavioral detection rather than spiking",a
+test-123,29358364,1,Single-cell stimulation affects rat detection; not spiking responses to microstimulation,a
+test-123,24899719,1,Single- and dual-site stimulation in collicular slices; population voltage imaging,a
+test-130,21917787,1,Social reward learning in striatum and OFC; no losartan or punishment,a
+test-130,22623666,1,Reward and punishment network connectivity; nonsocial and no drug,a
+test-130,24089495,1,Social motivation and ventral basal ganglia during effort; no angiotensin manipulation,a
+test-130,23365249,1,Social preferences and striatal learning signals in auctions; no drug,a
+test-130,26019333,1,Social value signals in striatum during trust game; no drug,a
+test-142,26377462,1,Maternal neural response to infant cry; not parent-child similarity,a
+test-142,36963845,0,"Child-adult differences in biological motion processing, not parent-child dyads",a
+test-142,22302817,0,Humor activation in children; no parents or emotional adjustment,a
+test-142,27122035,1,Developing emotion-circuit connectivity; no parent similarity or adjustment,a
+test-142,36192151,0,"Childhood network segregation and reasoning, not emotion or parents",a
+test-143,27927964,1,Value sensitivity among older adults in lottery choices; no learning or LC,a
+test-143,23761885,2,Older adults show impaired reward learning and weaker prediction-error responses,a
+test-143,20107069,1,Age-related suboptimal risky investment and accumbens variability; no learning-model or LC data,a
+test-143,31826943,2,"Modeled probabilistic learning in younger and older adults, including intact simple learning",a
+test-143,30120208,2,Compares probabilistic feedback learning and value discrimination in young and old,a
+test-149,22423085,0,"Cost of accumulating perceptual evidence, not event files",a
+test-149,26180211,0,Partial EMG errors in flanker decisions; no stimulus-action binding,a
+test-149,30655353,0,"Stop-signal timing adaptation, not conjunctive representations",a
+test-149,21734297,0,Recent reaches bias later reaches; no task-set or event-file retrieval,a
+test-149,30504276,0,"Attractor model of post-error slowing, not task switching",a
+test-153,20685994,0,Causality perception biases predictive eye movements; no saccadic displacement,a
+test-153,30104339,1,Saccade latency relates to perceived position shifts; no trans-saccadic displacement,a
+test-153,21430168,0,"EEG phase predicts saccade latency, not displacement error",a
+test-153,28242793,0,Learned expectations shape saccade reaction times,a
+test-153,21734296,1,Intrasaccadic shifts update following saccades; no EEG or awareness measure,a
+test-156,24478362,0,"Bimanual force sharing and motor noise, not tactile afferents",a
+test-156,20610745,1,Digit force planning in manipulation; no afferent recordings,a
+test-156,29686047,1,fMRI of anticipatory compensatory torque; not afferent torque coding,a
+test-156,29378865,0,Salient stimuli modulate force and vertex potentials,a
+test-156,29976624,1,Somatosensory gating during grasp; not afferent torque encoding,a
+test-157,25031399,1,"Single RCK1 residue in related BK channel controls ethanol, not sodium",a
+test-157,25740509,0,Kv7 voltage-sensor epilepsy mutations; no sodium or chloride gating,a
+test-157,20610766,0,"KCNQ3 pore residue governs trafficking, not ion sensing",a
+test-157,21414913,0,Kainate receptor dimer mutations; unrelated channel despite ion-binding sites,a
+test-157,20519529,2,Identifies sodium regulatory site in Slo2.2 RCK2 domain,a
+test-159,22131414,2,Chronic morphine enhances presynaptic glutamate release in BLA via D1 receptors,a
+test-159,24806690,1,Amygdala perineuronal net removal prevents relapse; not withdrawal synaptic changes,a
+test-159,26180204,1,"Opiate withdrawal adaptations in tVTA-VTA circuit, not amygdala",a
+test-159,36396404,1,"Morphine withdrawal synaptic plasticity in accumbens, not amygdala peptide control",a
+test-159,24027270,1,Withdrawal switches BLA memory signaling molecules; no synaptic or peptide data,a
+test-161,22399773,2,Directly compares prefrontal and parietal neurons under rule-based executive control,a
+test-161,26961957,1,Rule-dependent category coding in monkey PFC only; no parietal comparison,a
+test-161,34551937,1,PFC delay spiking variability in working memory; no parietal comparison,a
+test-161,27413146,0,Human EEG decision signals during delayed motion reports,a
+test-161,22573684,2,"Compares rule-selective neurons across PFC, premotor and parietal VIP",a
+test-181,21307250,0,"Ion regulation of kainate receptors, not proton-activated chloride channel",a
+test-181,26338330,0,Kv channel ataxia mutation affecting voltage sensing,a
+test-181,25392484,0,General review of ion channel signaling complexes,a
+test-181,30037834,1,Acid sensing via ASIC3-like channels in lamprey neurons; not PAC gating,a
+test-181,28159907,1,Proton-activated ASIC1a currents at calyx synapse; not PAC residues,a
+test-194,36914263,0,"Cerebellar inhibition and physical fatigue, not social or emotional processing",a
+test-194,24553928,1,Crus I/II in language prediction; no emotion or social inference,a
+test-194,20335485,1,Vermal and lateral cerebellum in sensory motion; no emotion tasks,a
+test-194,24806697,1,Cerebellar lesions impair action-perception coupling; not emotion or mentalizing,a
+test-194,22895727,1,Crus I connectivity in visual attention; no social cognition,a
+test-197,21068330,2,Linguistic primes about faces change N170 to subsequent faces,a
+test-197,30541914,1,N170 for meaningful Mooney faces predicts memory; no semantic information manipulation,a
+test-197,32122954,1,"ERPs before and after being informed about shapes; concerns awareness, not meaning",a
+test-197,21940445,1,N400 semantic processing depends on word visibility; not object knowledge,a
+test-197,32054678,0,Spatial attention speeds N2pc latency; no semantic knowledge,a
+dev-2,30120208,2,Compares probabilistic feedback learning and value discrimination in young and old,a
+dev-2,35654606,1,Pupil dilation tracks deliberation in valuation; no aging or learning,a
+dev-2,23761885,2,Older adults show impaired reward learning and weaker prediction-error responses,a
+dev-2,27927964,1,Value sensitivity among older adults in lottery choices; no learning or LC,a
+dev-2,31826943,2,"Modeled probabilistic learning in younger and older adults, including intact simple learning",a
+dev-14,23365249,1,Social preferences and striatal learning signals in auctions; no drug,a
+dev-14,22623666,1,Reward and punishment network connectivity; nonsocial and no drug,a
+dev-14,29255008,1,Social prediction learning in adolescents and adults; no drug or social reward,a
+dev-14,21917787,1,Social reward learning in striatum and OFC; no losartan or punishment,a
+dev-14,20573895,0,"Resolving conflicting social cues about emotion, not reward or punishment",a
+dev-16,28546307,1,Right Crus I/II in linguistic prediction; no emotion or mentalizing,a
+dev-16,36914263,0,"Cerebellar inhibition and physical fatigue, not social or emotional processing",a
+dev-16,24806697,1,Cerebellar lesions impair action-perception coupling; not emotion or mentalizing,a
+dev-16,22895727,1,Crus I connectivity in visual attention; no social cognition,a
+dev-16,24553928,1,Crus I/II in language prediction; no emotion or social inference,a
+dev-20,27413146,0,Human EEG decision signals during delayed motion reports,a
+dev-20,22399773,2,Directly compares prefrontal and parietal neurons under rule-based executive control,a
+dev-20,34551937,1,PFC delay spiking variability in working memory; no parietal comparison,a
+dev-20,22573684,2,"Compares rule-selective neurons across PFC, premotor and parietal VIP",a
+dev-20,26961957,1,Rule-dependent category coding in monkey PFC only; no parietal comparison,a
+dev-58,24478362,0,"Bimanual force sharing and motor noise, no tactile afferents",b
+dev-58,31235643,0,Motor cortex microstimulation maps in capuchins; no tactile encoding,b
+dev-58,29976624,1,"Sensory gating during grasp, but no afferent torque coding",b
+dev-58,29378865,0,Salient stimuli modulating force via cortex; unrelated to torque afferents,b
+dev-58,20610745,1,"Dexterous digit force and object roll control, no afferent recordings",b
+dev-74,36376077,1,"Preterm diffusion connectome and stress, thalamus not the focus",b
+dev-74,23197701,1,"Pulvinar inputs to MT maturing in marmoset, not perinatal human MRI",b
+dev-74,30150360,1,"Thalamic activity maturation in rats, not structure or microstructure",b
+dev-74,29255007,2,Preterm thalamic growth and thalamocortical microstructure at 32-40 weeks by MRI,b
+dev-74,24990927,2,Shows which thalamocortical networks are present in neonates versus emerging later,b
+dev-76,21715637,1,"Proton-gated ASIC heteromers and acidosis death, different channel family from PAC",b
+dev-76,26338330,0,Kv1.1 ataxia mutation and voltage gating; no proton sensing,b
+dev-76,28159907,1,"ASIC1a activated by synaptic protons, no gating-site information for PAC",b
+dev-76,23595764,1,"ASIC1a endocytosis in acidosis-induced death, not proton-sensing residues",b
+dev-76,30504272,0,Retinal synaptic cleft pH imaging; unrelated to acid-activated chloride channel,b
+dev-83,28087766,0,"Serotonin and glutamate cotransmission in amygdala, no SSRI pharmacokinetics",b
+dev-83,24790205,1,"SERT export from ER in neurons, no drug entry measurements",b
+dev-83,23152619,1,"Acute fluoxetine effects on human cortical synapses, not subcellular drug kinetics",b
+dev-83,30012692,0,Synaptobrevin fusion pore study; unrelated to SSRIs,b
+dev-83,23136413,1,"Dendritic serotonin release and fluoxetine sensitivity, no drug distribution data",b
+dev-84,35387870,1,"PVT oxytocin-receptor neurons and feeding, no opioid effects",b
+dev-84,20107050,0,"Vasopressin neuron phasic firing in hypothalamus, kappa-opioid only incidental",b
+dev-84,26180204,1,Morphine withdrawal changes in tVTA-VTA circuit rather than acute opioid action,b
+dev-84,32601247,2,Mu-opioid presynaptic suppression of GABA transmission in slices; analogous to PVT question,b
+dev-84,22131433,2,Mu but not kappa/delta agonists hyperpolarize neurons and inhibit IPSCs in slices,b
+dev-91,31341029,1,Regional transcriptome differences in monkey pyramidal neurons rather than endothelium,b
+dev-91,36180225,1,"Entorhinal neuron size and tangles in aging, no vascular transcriptomics",b
+dev-91,37037607,1,"Human snRNA-seq comparing cortical regions, but neurons and not endothelial cells",b
+dev-91,35853720,0,"Optic tract and V1 size heritability, no transcriptome or AD",b
+dev-91,33046556,1,"Blood flow and tau relations in AD, no endothelial expression",b
+dev-92,28154150,0,"Cross-education training in healthy people, neither PD nor perfusion coupling",b
+dev-92,35610051,0,"Stroke cortico-cerebellar coherence during tracking, no PD or treatment change",b
+dev-92,22357863,1,"PD blood flow changes with DBS during learning, not rehabilitation or coupling",b
+dev-92,22072682,1,"PD neurofeedback training improves motor scores, no perfusion-activity coupling",b
+dev-92,32284339,0,Beta-burst neurofeedback in healthy volunteers; not PD rehabilitation,b
+dev-99,35318284,0,"Frontotemporal degeneration histopathology networks, no glioma or MRI",b
+dev-99,26558781,1,"Glioblastoma molecular subtypes and survival, no MRI-microscopy correlation",b
+dev-99,23152594,0,Human auditory cortex T1 and tonotopic mapping; no tumor,b
+dev-99,28607172,1,"Ttyh1 and glioma cell invasion, not MRI signal basis",b
+dev-99,21832190,0,T1w/T2w myelin mapping of healthy cortex; no glioma pathology,b
+test-73,27798176,2,Alcohol-dependent patients show blunted prefrontal value inference with preserved prediction errors,b
+test-73,22396427,2,Reward anticipation signals in ventral striatum linked to alcohol risk and use,b
+test-73,30617206,1,"Dorsolateral striatal dopamine in compulsive alcohol seeking rats, no value encoding",b
+test-73,30509960,1,"Insula and relapse after punishment in rats, not non-alcohol reward learning",b
+test-73,20519550,2,"fMRI reinforcement learning in alcohol dependence: intact striatal errors, abnormal frontostriatal connectivity",b
+test-82,24501366,1,"Developmental conductive hearing loss and FM detection, no toxin or noise trauma",b
+test-82,29976623,1,"Age-related cochlear synaptopathy and temporal coding, no PCB or noise interaction",b
+test-82,25972177,1,"Noise recovery then aging interaction in cochlea, no PCB or midbrain",b
+test-82,32144181,1,"Noise-induced transduction loss in locust ear, no toxin interaction",b
+test-82,23536069,1,"Efferent protection from moderate-noise neuropathy, not PCB or midbrain organization",b
+test-195,23447612,2,Anti-NG2 antibody after hemisection improved transmission and locomotion and serotonergic axons,b
+test-195,25653370,1,"BDNF in post-injury bladder overactivity, not NG2 neutralization or NT-3",b
+test-195,20534825,2,NG2 blocks conduction; chondroitinase restores conduction and suggests locomotor gains,b
+test-195,30902870,2,Anti-Nogo-A antibody improves bladder pressure and sphincter EMG after spinal injury,b
+test-195,23804083,1,"Nerve graft plus chondroitinase restores urination after transection, different intervention",b
+test-52,21752996,1,"SCN output decline with age in mice, not sleep-loss brain morphology",b
+test-52,25209294,1,"Slow-wave activity across maturation after learning, no sleep deprivation",b
+test-52,25995467,1,"Cortical thinning explains aging slow waves, but no sleep-loss manipulation",b
+test-52,29581380,1,"Aged mouse cortical firing after sleep deprivation, not morphology or brain age",b
+test-52,20164352,2,Recovery sleep after deprivation restores brain function; delta power predicts recovery,b
+test-185,22399779,0,"Action how/why understanding systems, no political or partisan difference",b
+test-185,33203741,1,"Political in/outgroup observational learning, not partisan responses to political videos",b
+test-185,29378865,0,Corticomuscular responses to salient stimuli; no political content,b
+test-185,23055497,0,pSTS intentionality of moving shapes; no group-dependent interpretation,b
+test-185,28483974,0,Categorizing gender and race of faces; not partisan processing,b
+test-66,26843634,2,Astrocytic VIVIT rescues CA1 synaptic strength after brain injury; GFAP unchanged,b
+test-66,28559377,2,Astrocytic VIVIT lowers hyperexcitability and protects synapses in 5xFAD mice,b
+test-66,25673868,1,JAK/STAT3 as astrocyte reactivity pathway; not NFAT or vascular function,b
+test-66,23152597,2,"Gfa2-VIVIT improves cognition, synaptic function and glial activation in APP/PS1 mice",b
+test-66,27656027,1,"HHcy diet VCID model but tests anti-amyloid immunotherapy, not astrocytes",b
+test-189,23175846,1,"Bottom-up contrast versus attention in visual SSVEPs, no audiovisual coherence",b
+test-189,21228167,1,"Visual grouping and attention interaction in fMRI, not auditory streams",b
+test-189,22933811,1,"Audiovisual attention and semantic congruence, not temporal coherence of competing streams",b
+test-189,20826671,2,Attention enhances neural tracking of one of two competing auditory streams,b
+test-189,28592697,1,"Macaque visual beta-gamma top-down influences, not auditory or audiovisual",b
+test-39,30819797,1,"Q175 corticostriatal glutamate clearance deficits, no VGLUT3 manipulation",b
+test-39,29192125,1,"Endocannabinoid plasticity deficit in YAC128 striatum, not VGLUT3",b
+test-39,27147652,1,"Q175 motivation and dopamine release deficits, no VGLUT3 role",b
+test-39,35058372,1,"Indirect pathway dysregulation in Q175 mice, no VGLUT3 deletion",b
+test-39,29691329,1,"Striatal output synapse changes in R6/2 and YAC128, not VGLUT3",b
+test-64,21471355,1,"Repeated ethanol enhances NMDAR plasticity in mouse VTA, not tolerance",b
+test-64,36526372,1,"Chronic ethanol alters PAG-BNST dopamine circuit, tolerance not tested",b
+test-64,27170122,2,Drosophila ethanol tolerance needs deacetylase Sir2 in mushroom body lobes,b
+test-64,30737312,1,"mGlu5 in mouse BNST limits drinking, not tolerance forms",b
+test-64,21325511,2,Exposure duration determines short versus persistent molecular tolerance of BK channels,b
+test-183,23946393,2,"fMRI of hand ownership with multisensory congruence: premotor, parietal, cerebellar responses",b
+test-183,28821649,0,Effector-invariant reach coding in motor cortex; no ownership or agency,b
+test-183,35940875,2,Rubber hand illusion fMRI ties ownership to premotor and posterior parietal activity,b
+test-183,28053026,1,"EEG oscillations during rubber hand and afterimage illusions, no movement or agency",b
+test-183,24227734,0,Tool and hand representations in visual cortex; not ownership or agency,b
+test-35,26609160,0,Gamma synchrony model of resonant cortical interneurons; not GPe barrage,b
+test-35,26180189,0,Theoretical precise spiking network computation; not pallidal inhibition,b
+test-35,25926452,2,Tests whether GPe firing pauses in vivo are network driven,b
+test-35,30120205,0,V1 gamma-band network model; unrelated to GPe firing,b
+test-35,26937006,0,Developing hippocampal interneurons and GDPs; unrelated to GPe,b
+test-20,29483283,2,"Cell-type-specific ascending and descending inputs to IC excitatory, inhibitory neurons",b
+test-20,21430152,1,"NMDA-dependent integration in DNLL neurons, not corticofugal input to IC",b
+test-20,28842411,1,"Sound responses of IC GABA and glutamate neurons, no cortical input",b
+test-20,35273085,1,Optogenetic mapping of IC-to-cochlear nucleus projections rather than cortex-to-IC,b
+test-20,23447603,0,Chick nucleus laminaris inhibition for ITD tuning; unrelated circuit,b
+test-148,33097640,2,EEG contrast of sentences versus jabberwocky shows stronger tracking for meaningful composition,b
+test-148,32161141,1,"Predicting noun animacy with MEG/EEG similarity, not composition or dimensionality",b
+test-148,31570538,1,"fMRI decoding of sentence meaning from word models, not unfolding composition",b
+test-148,37059462,1,"Alpha/beta power tracks dependencies in stories, not dimensionality or jabberwocky",b
+test-148,28411271,1,"Pre-word semantic prediction potential in EEG, not sentence-level integration",b
+test-61,27170120,1,"Preserved syntax network in aging, not evidence accumulation or enrichment",b
+test-61,21880908,1,"Older adults' temporal cueing EEG, no evidence accumulation or reserve",b
+test-61,31399532,1,"Age differences in EEG pattern similarity for memory, not response speed",b
+test-61,29615485,1,"Alpha tACS improves inhibition in elderly, not decision accumulation",b
+test-61,24523538,1,"Feature attention SSVEPs in older adults, no enrichment or accumulation",b
+test-83,30209204,2,Female-only estrogen receptor dependence of hippocampal LTP; sex-specific potentiation mechanisms,b
+test-83,26269634,1,"Sex differences in E2 action at inhibitory synapses, not excitatory potentiation",b
+test-83,21123560,2,Estradiol acutely potentiates hippocampal EPSCs by raising glutamate release probability,b
+test-83,26937008,2,E2 potentiation in males and females uses distinct receptors; uncaging included,b
+test-83,30578341,2,"E2 potentiation kinases and calcium sources by sex, including expression requirement",b
+test-8,29431646,1,"BLA-entorhinal modulation of spatial memory consolidation, not neutral stimulus associations",b
+test-8,26843646,1,"Te2-BLA synchrony in remote fear recall, not neutral association consolidation",b
+test-8,23926265,2,Danger shifts neutral stimulus learning from perirhinal cortex to BLA,b
+test-8,20861367,2,Sensory preconditioning S2-S1 association does not require BLA when neutral,b
+test-8,33622774,1,"Human sensory cortex stores aversive conditioning, not neutral associations or PRh/BLA",b
+test-118,26538658,1,"Landmark coding in PPA, RSC and OPA, not categorization-navigation dissociation",b
+test-118,28821655,1,"Ventral versus dorsal object representations, not scenes or development",b
+test-118,28242798,0,Hemifield bias in evidence accumulation; unrelated to scene systems,b
+test-118,30348675,2,Double dissociation of PPA categorization and OPA navigation directly tests same hypothesis,b
+test-118,29720551,1,"Spatial direction formats in parietal cortex, not scene categorization dissociation",b

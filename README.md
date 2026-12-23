@@ -27,6 +27,7 @@ prompted.py              prompted zero-shot baseline
 evaluate.py              result tables from the saved runs
 retrieval_quality.py     relation between cited-reference recall and accuracy
 relevance_sheet.py       sheet for the hand-judged relevance
+relevance_analysis.py    summary of the relevance labels
 error_sheet.py           sheet for the hand categorisation of errors
 quantise.py              saves a 4-bit copy of a model
 config.json, prompts/    settings and prompt templates
@@ -80,6 +81,9 @@ Settings are in `config.json` and prompts in `prompts/`. Scoring runs are saved 
 ## Changes from the proposal
 
 - Pythia-6.9B replaces Llama-2-7B, whose weights need manual approval. Pythia was trained on the Pile (released in December 2020), before any test article was published. Llama-2-7B is still reported in the released baselines below.
+
+- All 100 development articles are also in the test set (with other altered versions, except 8 items), so the development set is not independent. The main results are also reported on the 100 test items outside it, and errors are pooled over the two models on the test set only.
+- Relevance and error categories are first labelled by a language model (`outputs/relevance_llm.csv`); human labels are planned.
 
 ## Released baselines
 

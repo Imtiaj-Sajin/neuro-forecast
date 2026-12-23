@@ -1,8 +1,9 @@
 """
 Sheet for the hand categorisation of errors.
 
-Errors of the main method (MedCPT, query Q2, time-restricted, k=5, result span), pooled over the
-test and development sets and all models that are not marked as contaminated.
+Errors of the main method (MedCPT, query Q2, time-restricted, k=5, result span) on the test set,
+pooled over all models that are not marked as contaminated. The development set is left out because
+its articles are also in the test set.
 
 Usage: python error_sheet.py           writes outputs/error_sheet.csv
 Columns to fill in
@@ -29,21 +30,20 @@ if __name__ == "__main__":
              if r["query"] == "Q2" and r["condition"] == "restricted"}
     wrong = {}
     for model, m in cfg["models"].items():
-        for split in ("test", "dev"):
-            path = f'{cfg["paths"]["runs"]}/{model}/{split}/{RUN}.jsonl'
-            if m["contaminated"] or not os.path.exists(path):
-                continue
-            for i, d in margins(read_jsonl(path), "result").items():
-                if d <= 0:
-                    wrong.setdefault(i, {})[model] = d
-    items = [r for s in ("test", "dev") for r in read_jsonl(f"{data}/{s}.jsonl") if r["id"] in wrong]
+        path = f'{cfg["paths"]["runs"]}/{model}/test/{RUN}.jsonl'
+        if m["contaminated"] or not os.path.exists(path):
+            continue
+        for i, d in margins(read_jsonl(path), "result").items():
+            if d <= 0:
+                wrong.setdefault(i, {})[model] = d
+    items = [r for r in read_jsonl(f"{data}/test.jsonl") if r["id"] in wrong]
     with open(out, "w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
-        w.writerow(["item", "source", "wrong_models", "change_type", "evidence", "notes", "background",
+        w.writerow(["item", "wrong_models", "change_type", "evidence", "notes", "background",
                     "published_result", "altered_result", "margins"] + [f"retrieved_{n + 1}" for n in range(K)])
         for it in items:
             res = [" ".join(it[f"{v}_sents"][j] for j in it[f"result_idx_{v}"]) for v in ("original", "altered")]
             docs = [corpus[p]["title"] + "\n" + corpus[p]["abstract"] for p in ranks[it["id"]]]
-            w.writerow([it["id"], it["id"].split("-")[0], ", ".join(wrong[it["id"]]), "", "", "", it["background"], *res,
+            w.writerow([it["id"], ", ".join(wrong[it["id"]]), "", "", "", it["background"], *res,
                         "; ".join(f"{m} {d:.4f}" for m, d in wrong[it["id"]].items()), *docs])
     print(f"wrote {out}: {sum(map(len, wrong.values()))} errors on {len(items)} different items")
