@@ -1,0 +1,201 @@
+item,change_type,also,difference
+test-145,time,,brief -> sustained oscillations
+test-32,direction,,enhanced LTP and deficient LTD -> enhanced LTD and deficient LTP
+test-34,region,direction cell_molecule,hippocampal CA1 -> nucleus accumbens; exacerbated -> ameliorated; hM3Dq -> hM4Dis
+test-74,direction,,black responses dominate -> white responses dominate
+test-17,direction,,entrainment strongest in HC -> strongest in TS
+test-98,direction,,not sufficient -> necessary; limited -> general capacity; does not ensure -> does ensure
+test-85,region,,lateral contralateral pRN -> medial ipsilateral pRN
+test-172,direction,region,synapses not affected -> excitatory affected; less -> more excitable; does not promote -> promotes
+test-174,direction,,minimal differences and moderate similarity -> absent differences and high similarity
+test-103,cell_molecule,,Axin1 knock-out via gammaC3 -> gammaC3 knock-out via Axin1
+test-77,direction,,increased -> reduced turn-taking
+test-55,region,,anterior cingulate cortex -> medial prefrontal cortex
+test-47,direction,,postictal increase -> decrease in HCVR; hyperthermia -> hypothermia
+test-23,other,,surface area and cortical thickness swapped
+test-133,region,,caudal/dorsal and rostral/ventral swapped; vmPFC -> dmPFC
+test-140,direction,time,increased -> reduced expression; early -> delayed maturation; suppress -> enhance remyelination
+test-165,other,direction,laminar-specific -> cell type-specific; frequency-dependent -> frequency-independent
+test-76,direction,,contracts and obscures -> enlarges and exposes
+test-164,direction,region,complete clearance decreased -> increased; diverged -> paralleled; right -> left side
+test-130,region,,ventral -> dorsal striatum; VTA -> substantia nigra
+test-189,other,,response to visual stimulus -> response to transient deviants
+test-95,direction,,release rises with higher -> lower firing frequency; increased -> decreased currents
+test-136,direction,time,adults and children swapped for mentalizing versus body/motion reliance
+test-56,direction,,reduced -> enhanced correlations; increases and decreases swapped
+test-86,other,direction,linear symmetric -> nonlinear asymmetric dynamics; prevent -> lead to bias
+test-120,direction,,event rate increased -> decreased; excessive -> insufficient; below -> above
+test-99,direction,,preserved -> reduced plasticity; abolished -> increased changes; modulating -> suppressing
+test-104,cell_molecule,,Off parasol/Large Off cells -> On parasol/Large On cells
+test-70,direction,region cell_molecule,elevate D2-MSN output -> dampen D1-MSN output; excitatory/inhibitory swapped; core -> shell
+test-106,time,direction,gradual -> abrupt shift with age; lower -> higher slow-wave frequency
+test-93,direction,,L2/3 hyperexcitability and CA1 hypoexcitability -> reversed
+test-66,direction,,smaller -> larger Ca2+ transients; decreased -> increased NFAT4 activation
+test-160,other,region,surface area -> cortical thickness; two right -> four left hemisphere sulci
+test-41,direction,,enhanced -> attenuated evoked responses and contour integration
+test-9,direction,region time,expansion/increase -> reduction/decrease; lateral -> medial; later -> earlier; faster -> slower
+test-177,direction,time,timescales decrease -> increase along hierarchy; offset -> peak latencies
+test-178,direction,cell_molecule,synaptic proteins increased -> unchanged; Abeta40 -> Abeta42
+test-13,time,direction,cueing effective in REM not SWS -> SWS not REM
+test-159,direction,,increases -> reduces peptide inhibition of neurotransmission
+test-195,cell_molecule,,combined AAV-NG2Ab+AAV-NT3 -> AAV-NG2Ab only
+test-123,direction,,excitatory near and inhibitory distributed -> inhibitory near and excitatory distributed
+test-150,direction,time,gamma absent and halothane-dependent -> present and independent; 120 -> 80 Hz
+test-114,time,direction,solely early -> also late latencies; less -> more orientation-selective
+test-124,direction,,reduced -> elevated GMD
+test-44,direction,,excitatory -> inhibitory neurotransmission; increased -> decreased efficacy
+test-33,direction,time,lowered -> heightened threshold; rapid -> slow onset
+test-121,direction,,astrocyte activity elevated -> depressed
+test-107,direction,,decreased by XXY and increased by XYY -> reversed
+test-97,cell_molecule,,Cav2.2 -> Cav2.3; glutamate -> GABA release
+test-46,direction,,lower -> higher selectivity; diminished -> enhanced after experience
+test-156,direction,,static responses superior -> inferior; human discrimination superior -> inferior
+test-90,direction,,reduction -> accumulation of ubiquitinated proteins; decreased -> increased PrPC; promotes -> hampers
+test-190,region,,left -> right hemisphere
+test-29,direction,,little -> high correlation
+test-139,direction,time,presence -> absence of relevant input; delayed -> premature responses
+test-15,direction,,positive -> negative correlation at rest; reversed during alertness
+test-45,direction,,DYN deletion increased -> decreased alcohol intake; excitability increased -> decreased
+test-199,direction,,reduced -> increased bias and risky choice
+test-0,region,,posterior -> anterior to scene perception areas
+test-179,direction,,phagocytic capacity sustained -> overwhelmed; no change -> dramatic change in dying neurons
+test-42,direction,,decreased -> increased trade-off amplitude
+test-157,cell_molecule,other,sodium-binding position E373 -> M335A; two -> three sites
+test-79,direction,,decreased -> increased impulsivity and risky choice; enhanced -> suppressed dopaminergic activity
+test-60,cell_molecule,,choline -> acetylcholine as primary ligand; aminergic -> histaminergic
+test-21,direction,,reafference and motor cortex not required -> both required
+test-188,time,region,fast theta -> slow theta; parietal and occipital swapped
+test-8,region,,BLA and PRh swapped
+test-167,direction,,discounting behavior also differed -> did not differ
+test-113,direction,,expected -> unexpected behaviors better decoded
+test-82,direction,,reduced -> increased inhibition
+test-18,direction,,weaker -> stronger inhibition; higher -> lower signal-to-noise ratio needed
+test-19,direction,,inhibits -> facilitates motor-evoked potentials
+test-143,direction,time,older adults' dilations larger -> smaller; choice phase only -> both phases
+test-170,time,,500 ms excitation -> 100 ms; inhibition several seconds -> hundreds of milliseconds
+test-35,direction,,firing rate and regularity increased -> decreased; reduced -> increased initially
+test-25,region,,pons -> medulla
+test-171,direction,time,wide -> narrow range of delays; expanded -> not expanded integration
+test-83,direction,,increase -> decrease in AMPAR conductance and nonconductive properties
+test-151,direction,,enhanced -> impaired synaptic development
+test-186,region,,MT+ and V6 swapped
+test-59,cell_molecule,,firing reduced in CA1 pyramidal neurons -> in inhibitory interneurons
+test-135,direction,,cortico-cerebellar rsFC increased -> decreased; sensorimotor decreased -> increased
+test-71,direction,,detectable overlap -> no overlap; strongly correlated -> weakly correlated codes
+test-175,direction,cell_molecule,more -> less increase in SHRs; SHRs/WKY swapped; AP5 -> MK-801
+test-3,direction,,narrowband theta decreases -> increases during successful memory
+test-128,region,,thalamic input -> cortical input to BLa
+test-30,direction,other,related to -> unrelated to sensory noise; general -> circumscribed bias
+test-22,cell_molecule,direction,PNs and FSNs swapped; global rise of excitation -> inhibition
+test-81,direction,,enhanced -> attenuated hypersensitivity; stimulated -> prevented 3-NT increases
+test-176,region,direction cell_molecule other,NAc core -> shell; lever/food cup swapped; AM251 -> rimonabant; male -> female
+test-7,direction,other,voxels suppressed -> activated by demand; frequency -> variety of activities
+test-1,direction,,increased -> inhibited scratching; Fos decreased -> increased; thresholds decreased -> increased
+test-122,direction,,faster -> slower diffusion; increased -> decreased D values
+test-88,direction,region,no glucose increases -> corresponding increases; sensorimotor -> visual networks
+test-65,direction,,PKCdelta downstream of TrkB/DAG -> upstream of TrkB/DAG
+test-68,direction,time,increase -> decrease in correlation and connectivity; Down-states -> Up-states
+test-138,direction,,weaker -> stronger tuning; lowered -> heightened suppression
+test-119,direction,,VP GABA neurons excited -> inhibited by reward cues
+test-80,direction,,lower -> higher SNR; decreases -> increases semantic representation
+test-75,region,,amygdala -> hippocampus
+test-162,time,other,delta -> alpha phase-locking; slow -> fast speech
+test-63,region,,dorsal -> ventral striatum
+test-147,region,,early visual and inferior-parietal/superior-temporal cortices swapped
+test-58,other,cell_molecule,regular -> irregular firing in VIP cells; Chandelier -> neurogliaform cells
+test-16,direction,,responses differ -> do not differ; consistent -> inconsistent with studies
+test-64,direction,,independent of -> dependent on Hr38; suppressed/enhanced by Sirt1 swapped
+test-126,direction,time,ipsilateral synchronization -> desynchronization; alpha -> gamma frequency
+test-50,direction,,diminished (LTD) -> enhanced (LTP)
+test-78,other,direction,smooth -> areal gradient; invalidate -> validate boundaries
+test-168,direction,,increased -> decreased pupil dilation and theta/alpha power
+test-194,region,,lateral and medial cerebellum swapped
+test-67,time,,gamma -> theta oscillations
+test-57,direction,,no differences -> differences; slightly -> greatly
+test-2,direction,,consistent -> unique patterns; downregulated -> upregulated; homogeneity -> heterogeneity
+test-181,direction,,cooperatively -> independently; knock-out mice resist -> respond to chloral hydrate
+test-116,direction,,increased -> reduced excitability at likely distractor locations
+test-196,direction,,suppressed -> enhanced sensitization; did not affect -> increased CSD susceptibility
+test-154,direction,,depolarized -> hyperpolarized
+test-54,direction,,more -> less strongly influenced; chose -> discarded preferred nutrients
+test-132,cell_molecule,direction,D2R -> D1R MSNs; induces -> reduces plasticity
+test-72,direction,time,increase -> plateau; affected -> unaffected by probability; shorter -> longer cue
+test-24,cell_molecule,,tonic and phasic neurons swapped
+test-94,cell_molecule,,GABA -> glutamate; GABAA -> NMDA receptors
+test-193,direction,,current goal tracked worse -> better; slower/faster learning swapped
+test-134,region,,superior -> inferior colliculus
+test-28,direction,,MFN2 knockdown -> overexpression
+test-51,cell_molecule,,escitalopram and fluoxetine -> sertraline and paroxetine
+test-129,direction,,surpluses -> deficits in branching and outgrowth
+test-182,direction,,hyperactive -> hypoactive; increased -> decreased psychostimulant sensitivity
+test-169,direction,,strengthening/weakening swapped; other frequencies ineffective -> effective
+test-180,direction,,anodal and cathodal activation swapped
+test-52,other,time,brain age increase of 1-2 -> 4-5 years
+test-155,direction,,supercritical to subcritical -> subcritical to supercritical
+test-187,other,,heterogeneous tuning and stereotyped dynamics -> stereotyped tuning and heterogeneous dynamics
+test-184,time,,alpha and beta bands swapped
+test-117,cell_molecule,direction,HFLS -> CCK knock-out; CCK1R -> CCK3R; excitatory -> inhibitory LTP
+test-146,direction,,amplified -> suppressed sensory responses
+test-191,direction,region,lower -> higher in children; right -> left hemisphere
+test-10,direction,other,reduces -> increases state-dependent differences; temporal features affected -> not affected
+test-108,region,other,LPB-MnPO and LPB-CeA pathways swapped; cold -> heat exposure
+test-69,region,,posterior -> hippocampal/anterior temporal; parietal -> frontal; salience -> default mode network
+test-127,direction,,population response increase -> decrease
+test-148,region,,temporal/parietal and left superior frontal/right orbitofrontal swapped
+test-197,direction,,N170 smaller -> larger; N400 increased -> reduced; alpha/beta increase -> decrease
+test-61,direction,,steepest -> shallowest accumulation rates
+test-6,region,,lower visual areas and posterior cingulate swapped
+test-48,direction,time,enhanced -> reduced neural responses; long -> short gaps
+test-149,direction,,inversely -> directly proportional
+test-11,direction,,low and high contrast swapped for OFF versus ON dominance
+test-173,direction,region,depending on -> irrespective of task; faster -> limited effect; prefrontal -> premotor
+test-36,direction,cell_molecule time,impairs -> enhances synaptic modifications; preserved -> disrupted; somatostatin -> GABA; acute -> repetitive
+test-115,direction,time,similar -> increased/different from humans; greater -> reduced variability; latencies swapped
+test-131,region,,left and right lateralization swapped; right -> left amygdala
+test-137,time,direction,short fragmented -> long continuous wakefulness; likely -> not ligand effects
+test-26,direction,cell_molecule,reduction of -> prolonged alkalization; glutamatergic -> cholinergic
+test-112,other,,distinct -> overlapping representations; tactile and motor models swapped
+test-118,time,direction,navigation later -> earlier to develop; impaired function swapped
+test-12,region,,occipital and whole-head coherence swapped
+test-163,direction,region cell_molecule,excitation -> inhibition; inferior -> superior bulb; R4d -> TuBu neurons
+test-152,time,,delta -> alpha band
+test-185,region,,visual/auditory -> motor/somatosensory cortices; sensorimotor -> visual cortex
+test-166,region,,ventral and dorsal mPFC swapped; rostral -> caudal mPFC
+test-62,direction,,responses decrease -> increase; increased -> decreased in REM; strongly -> weakly modulated
+test-142,direction,,higher -> lower similarity linked to better adjustment
+test-20,cell_molecule,direction,IC GABA and glutamatergic neurons swapped; excitation amplifies -> inhibition dampens
+test-73,direction,,increased -> decreased time; blunted -> heightened; support -> refute hypotheses
+test-102,direction,,EPSC and IPSC changes swapped; larger -> smaller RRP; reduced -> increased spine density
+test-183,region,,posterior parietal -> posterior temporal; superior temporal -> superior parietal
+test-87,other,,synaptic vesicle exocytosis -> endocytosis
+test-100,direction,,decreased -> increased macrophage activation
+test-101,time,cell_molecule,G1 -> G2 cell cycle phase; TBR2+ and TBR1+ cells swapped
+test-5,direction,,females higher -> males higher
+test-96,direction,,excitatory -> inhibitory target; facilitated -> inhibited endocytosis
+test-158,direction,cell_molecule,stable cells recruited more -> remapping cells recruited more
+test-39,direction,time cell_molecule,activation -> suppression of Akt/ERK1/2; short-term -> long-term memory; microgliosis -> astrogliosis
+test-53,direction,,positive feedback less activation -> higher activation; negative reversed
+test-141,direction,time,long sleepers -> short sleepers have larger brain volumes
+test-105,direction,,activated -> inhibited by aversive stimuli; increases -> reduces anxiety-related behavior
+test-125,direction,,increased -> decreased lever pressing; impaired -> enhanced extinction retention
+test-31,direction,region,entangling into larger association -> disintegrating into smaller segregation domains; intracellular -> intercellular
+test-110,other,,resting-state encoding and consolidation -> task-related encoding and retrieval
+test-153,time,,100 ms -> 800 ms
+test-14,region,,SNc and VTA swapped
+test-198,direction,region,slower but improved -> faster but worsened; shallower -> deeper layers
+test-161,region,,parietal and prefrontal cortex swapped
+test-43,direction,,enhanced -> abolished
+test-144,direction,,reductions -> increases in repetition suppression; greater -> smaller challenges
+test-40,direction,,higher -> lower prefrontal activity; hyperactivations -> hypoactivations
+test-37,direction,other,increased -> reduced food intake; polarized -> depolarized; electrophysiological -> chemogenetic; diversity -> palatability
+test-27,cell_molecule,,AMPA -> NMDA receptors
+test-49,direction,time,enhances -> suppresses firing; acute -> chronic morphine
+test-89,direction,,neurogenesis reduced -> increased
+test-192,direction,,attractive and repulsive biases swapped
+test-84,direction,,stronger -> weaker connectivity; correlated -> uncorrelated; may -> may not modulate
+test-92,direction,,enhanced -> attenuated low-frequency responses; diminished -> enhanced by arousal
+test-91,direction,,GLT1 higher -> lower; GLAST lower -> higher; GluA1 absence -> increase
+test-4,direction,,higher accuracy in dynamic and static conditions swapped
+test-111,time,,DNN features early (66 ms) and visuo-semantic late (146 ms) -> reversed
+test-109,direction,time other,depolarized -> hyperpolarized; increased -> reduced; NREM -> REM; in vivo -> ex vivo
+test-38,direction,,pupil size increased -> decreased; alpha decreased -> increased; negative -> positive correlation

@@ -1,3 +1,7 @@
 model,retriever,k,items,share_with_ref,gain_with_ref,gain_with_ref_low,gain_with_ref_high,gain_without_ref,gain_without_ref_low,gain_without_ref_high,gain_difference,gain_difference_low,gain_difference_high,recall_log_odds,recall_log_odds_low,recall_log_odds_high
 galactica,bm25,5,88,0.5417,0.6993,-1.4601,3.1496,-0.8264,-8.0656,6.8966,1.5257,-5.4719,8.6596,-0.701,-2.7212,2.0769
 galactica,medcpt,5,88,0.4508,0.8403,0.0,3.0928,0.0,-5.7381,5.8824,0.8403,-4.1519,6.4209,-0.1489,-2.4795,4.8466
+galactica,rerank,5,88,0.5833,0.0,-1.9234,1.9868,-2.7273,-10.3811,4.0,2.7273,-2.6424,9.3784,-0.2577,-2.2032,2.2007
+pythia,bm25,5,88,0.5417,-2.0979,-7.2464,1.4925,-0.8264,-2.9417,0.0,-1.2715,-6.8493,2.9676,-1.0008,-2.9386,0.8621
+pythia,medcpt,5,88,0.4508,0.0,-6.5798,5.7385,0.0,-4.3173,4.4444,0.0,-7.6174,6.7634,-0.0669,-2.0002,2.9272
+pythia,rerank,5,88,0.5833,-1.9481,-7.2738,2.5333,-1.8182,-6.7972,1.87,-0.1299,-5.9233,5.6586,-0.6575,-2.2529,1.0934
