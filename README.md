@@ -37,6 +37,7 @@ data/processed/          cleaned test/dev sets, corpus, relevance labels (genera
 outputs/                 results tables and statistics
 docs/proposal/           initial and final proposal (PDF and LaTeX)
 docs/feedback/           instructor feedback on the proposals
+docs/work_log.md         when each step was done
 research/                topic selection, dataset checks, related work and design notes
 ```
 
