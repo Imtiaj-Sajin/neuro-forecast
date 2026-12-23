@@ -1,0 +1,3 @@
+model,retriever,k,items,share_with_ref,gain_with_ref,gain_with_ref_low,gain_with_ref_high,gain_without_ref,gain_without_ref_low,gain_without_ref_high,gain_difference,gain_difference_low,gain_difference_high,recall_log_odds,recall_log_odds_low,recall_log_odds_high
+galactica,bm25,5,179,0.4991,-3.7313,-8.7413,1.107,-2.2305,-6.098,1.2776,-1.5009,-7.2429,4.782,0.538,-0.6004,2.297
+galactica,medcpt,5,179,0.4767,-1.5625,-4.9248,1.8315,0.3559,-2.9523,3.9072,-1.9184,-6.6204,2.497,-0.6982,-1.8026,0.6288
