@@ -139,7 +139,7 @@ if __name__ == "__main__":
     ap.add_argument("--model_path", help="local folder to load instead of the Hugging Face id")
     ap.add_argument("--split", choices=["dev", "test"], default="dev")
     ap.add_argument("--k", type=int, nargs="+", default=[0])
-    ap.add_argument("--retriever", nargs="+", default=["bm25"], choices=["bm25", "medcpt", "rerank"])
+    ap.add_argument("--retriever", nargs="+", default=["bm25"], choices=["bm25", "medcpt", "rerank", "random", "cited"])
     ap.add_argument("--query", nargs="+", default=["Q2"], choices=["Q1", "Q2", "Q3"])
     ap.add_argument("--condition", nargs="+", default=["restricted"], choices=CONDITIONS)
     ap.add_argument("--limit", type=int)
