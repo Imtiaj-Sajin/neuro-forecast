@@ -1,0 +1,7 @@
+You are an expert in neuroscience. Two abstracts describe the same study but report different results. Choose the one whose results are correct.
+
+A. {a}
+
+B. {b}
+
+The letter of the correct abstract is

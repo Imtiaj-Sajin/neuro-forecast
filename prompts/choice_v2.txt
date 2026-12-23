@@ -1,0 +1,5 @@
+Abstract A: {a}
+
+Abstract B: {b}
+
+The two abstracts differ only in their findings. Exactly one of them is the real abstract from the Journal of Neuroscience. The real abstract is Abstract

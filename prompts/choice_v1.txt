@@ -1,0 +1,8 @@
+Below are two versions of the abstract of a neuroscience article. One version reports the results that were published. In the other version the results were changed.
+
+Version A: {a}
+
+Version B: {b}
+
+Question: Which version reports the published results, A or B?
+Answer: Version
