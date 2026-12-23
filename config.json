@@ -1,0 +1,20 @@
+{
+  "paths": {"processed": "data/processed", "runs": "outputs/runs"},
+  "retrieval": {
+    "bm25": {"k1": 1.2, "b": 0.75},
+    "medcpt": {
+      "query_encoder": "ncbi/MedCPT-Query-Encoder",
+      "article_encoder": "ncbi/MedCPT-Article-Encoder",
+      "cross_encoder": "ncbi/MedCPT-Cross-Encoder",
+      "max_length": 512, "batch_size": 64
+    },
+    "depth": 100,
+    "tfidf_terms": 15
+  },
+  "scoring": {"doc_tokens": 200, "max_length": 2048, "quantisation": "nf4 (4-bit), float16 compute"},
+  "models": {
+    "galactica": {"id": "facebook/galactica-6.7b", "contaminated": false},
+    "pythia": {"id": "EleutherAI/pythia-6.9b", "contaminated": false},
+    "mistral": {"id": "mistralai/Mistral-7B-v0.1", "contaminated": true}
+  }
+}
