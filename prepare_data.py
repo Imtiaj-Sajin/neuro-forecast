@@ -3,6 +3,7 @@ Data preparation for CSC5515 G24 project
 Time-Restricted Evidence Retrieval for Predicting Neuroscience Experimental Results with LLMs
 
 Steps
+  0. download  Save the two BrainBench sets from Hugging Face as CSV files in data/raw.
   1. tests   Clean the BrainBench test cases, mark the result span (sentences that differ
              between the original and altered abstract) and print statistics.
   2. corpus  Download Journal of Neuroscience abstracts (PubMed, 2010-2024) with PMID,
@@ -11,6 +12,7 @@ Steps
              (relevance labels for Recall@k and MRR).
 
 Usage
+  python prepare_data.py download
   python prepare_data.py tests  --human BrainBench_Human_v0.1.csv --gpt4 BrainBench_GPT-4_v0.1.csv
   python prepare_data.py corpus --start 2010 --end 2024
   python prepare_data.py refs
@@ -20,6 +22,7 @@ Set NCBI_API_KEY (optional) to raise the E-utilities rate limit. Output goes to 
 """
 import argparse
 import difflib
+import io
 import json
 import os
 import re
@@ -30,6 +33,28 @@ import xml.etree.ElementTree as ET
 OUT = os.path.join("data", "processed")
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 SENT_SPLIT = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9(\[])")
+
+
+# ---------- 0. BrainBench download ----------
+
+def download_brainbench(raw_dir=os.path.join("data", "raw")):
+    import pandas as pd
+    import requests
+    os.makedirs(raw_dir, exist_ok=True)
+    for name in ("BrainBench_Human_v0.1.csv", "BrainBench_GPT-4_v0.1.csv"):
+        api = f"https://huggingface.co/api/datasets/BrainGPT/{name}/tree/main?recursive=true"
+        resp = requests.get(api, timeout=60)
+        resp.raise_for_status()
+        files = [f["path"] for f in resp.json() if f["path"].endswith(".parquet")]
+        frames = []
+        for path in files:
+            url = f"https://huggingface.co/datasets/BrainGPT/{name}/resolve/main/{path}"
+            data = requests.get(url, timeout=120)
+            data.raise_for_status()
+            frames.append(pd.read_parquet(io.BytesIO(data.content)))
+        df = pd.concat(frames, ignore_index=True)
+        df.to_csv(os.path.join(raw_dir, name), index=False, encoding="utf-8")
+        print(f"{name}: {len(df)} rows, columns {list(df.columns)}")
 
 
 # ---------- 1. test cases ----------
@@ -144,6 +169,7 @@ def parse_articles(xml_text):
 def prepare_corpus(start, end, journal):
     os.makedirs(OUT, exist_ok=True)
     n = 0
+    seen = set()  # a record can match two years (electronic and print date)
     with open(f"{OUT}/corpus.jsonl", "w") as f:
         for year in range(start, end + 1):
             term = f'"{journal}"[ta] AND {year}[dp] AND hasabstract'
@@ -154,6 +180,9 @@ def prepare_corpus(start, end, journal):
                 xml_text = eutils("efetch.fcgi", db="pubmed", query_key=res["querykey"],
                                   WebEnv=res["webenv"], retstart=retstart, retmax=200, retmode="xml")
                 for d in parse_articles(xml_text):
+                    if d["pmid"] in seen:
+                        continue
+                    seen.add(d["pmid"])
                     f.write(json.dumps(d) + "\n")
                     n += 1
             print(f"{year}: {count} records")
@@ -162,24 +191,35 @@ def prepare_corpus(start, end, journal):
 
 # ---------- 3. cited references ----------
 
-def prepare_refs():
+def prepare_refs(batch=50):
+    docs = [json.loads(l) for l in open(f"{OUT}/corpus.jsonl", encoding="utf-8")]
+    corpus = {d["pmid"] for d in docs}
+    doi_to_pmid = {d["doi"].lower(): d["pmid"] for d in docs if d["doi"]}
     labels = {}
     for split in ("test", "dev"):
         if not os.path.exists(f"{OUT}/{split}.jsonl"):
             continue
-        for line in open(f"{OUT}/{split}.jsonl"):
+        for line in open(f"{OUT}/{split}.jsonl", encoding="utf-8"):
             item = json.loads(line)
-            res = json.loads(eutils("esearch.fcgi", db="pubmed", term=f'{item["doi"]}[aid]',
-                                    retmode="json"))["esearchresult"]["idlist"]
-            if not res:
-                labels[item["id"]] = {"pmid": None, "refs": []}
-                continue
-            links = json.loads(eutils("elink.fcgi", dbfrom="pubmed", db="pubmed", id=res[0],
-                                      linkname="pubmed_pubmed_refs", retmode="json"))
-            refs = [l for ls in links["linksets"] for db in ls.get("linksetdbs", []) for l in db["links"]]
-            labels[item["id"]] = {"pmid": res[0], "refs": refs}
-    corpus = {json.loads(l)["pmid"] for l in open(f"{OUT}/corpus.jsonl")} if os.path.exists(
-        f"{OUT}/corpus.jsonl") else set()
+            doi = re.sub(r"^(https?://(dx\.)?doi\.org/|doi:\s*)", "", item["doi"], flags=re.I)
+            pmid = doi_to_pmid.get(doi.lower())
+            if pmid is None:  # not in the corpus: ask PubMed
+                found = json.loads(eutils("esearch.fcgi", db="pubmed", term=f"{doi}[aid]",
+                                          retmode="json"))["esearchresult"]["idlist"]
+                pmid = found[0] if len(found) == 1 else None
+            labels[item["id"]] = {"pmid": pmid, "refs": []}
+
+    # one linkset per source article is returned when the ids are sent as separate parameters
+    pmids = sorted({v["pmid"] for v in labels.values() if v["pmid"]})
+    refs = {}
+    for i in range(0, len(pmids), batch):
+        links = json.loads(eutils("elink.fcgi", dbfrom="pubmed", db="pubmed", id=pmids[i:i + batch],
+                                  linkname="pubmed_pubmed_refs", retmode="json"))
+        for ls in links["linksets"]:
+            assert len(ls["ids"]) == 1, "ELink merged several source articles"
+            refs[str(ls["ids"][0])] = [str(l) for db in ls.get("linksetdbs", []) for l in db["links"]]
+    for v in labels.values():
+        v["refs"] = refs.get(v["pmid"], [])
     for v in labels.values():
         v["refs_in_corpus"] = [p for p in v["refs"] if p in corpus]
     json.dump(labels, open(f"{OUT}/relevance.json", "w"), indent=1)
@@ -190,14 +230,16 @@ def prepare_refs():
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["tests", "corpus", "refs"])
-    ap.add_argument("--human", default="BrainBench_Human_v0.1.csv")
-    ap.add_argument("--gpt4", default="BrainBench_GPT-4_v0.1.csv")
+    ap.add_argument("step", choices=["download", "tests", "corpus", "refs"])
+    ap.add_argument("--human", default="data/raw/BrainBench_Human_v0.1.csv")
+    ap.add_argument("--gpt4", default="data/raw/BrainBench_GPT-4_v0.1.csv")
     ap.add_argument("--start", type=int, default=2010)
     ap.add_argument("--end", type=int, default=2024)
     ap.add_argument("--journal", default="J Neurosci")
     a = ap.parse_args()
-    if a.step == "tests":
+    if a.step == "download":
+        download_brainbench()
+    elif a.step == "tests":
         prepare_tests(a.human, "test")
         prepare_tests(a.gpt4, "dev")
     elif a.step == "corpus":

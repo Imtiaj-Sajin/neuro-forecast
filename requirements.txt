@@ -1,3 +1,9 @@
-numpy
-pandas
-requests
+numpy==2.4.6
+pandas==3.0.3
+pyarrow==18.1.0
+requests==2.31.0
+scipy==1.15.3
+torch==2.7.0
+transformers==4.51.3
+accelerate==1.15.0
+bitsandbytes==0.45.5
