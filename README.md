@@ -29,6 +29,8 @@ retrieval_quality.py     relation between cited-reference recall and accuracy
 relevance_sheet.py       sheet for the hand-judged relevance
 relevance_analysis.py    summary of the relevance labels
 error_sheet.py           sheet for the hand categorisation of errors
+error_batches.py         blinded batches for labelling errors
+paper_tables.py          all tables and figures of the report
 quantise.py              saves a 4-bit copy of a model
 config.json, prompts/    settings and prompt templates
 tests/                   checks of the core functions
@@ -38,6 +40,7 @@ data/processed/          cleaned test/dev sets, corpus, relevance labels (genera
 outputs/                 results tables and statistics
 docs/proposal/           initial and final proposal (PDF and LaTeX)
 docs/feedback/           instructor feedback on the proposals
+docs/report/             report (LaTeX, bibliography, tables, figures, PDF)
 docs/work_log.md         when each step was done
 research/                topic selection, dataset checks, related work and design notes
 ```
@@ -74,9 +77,25 @@ python scoring.py --model galactica --split dev --k 0 1 3 5 --retriever bm25 med
 python prompted.py --model galactica --split dev
 python evaluate.py --split dev            # all tables, from the saved runs
 python retrieval_quality.py --split dev
+python paper_tables.py                    # report tables and figures, after both scripts above with --split test
 ```
 
 Settings are in `config.json` and prompts in `prompts/`. Scoring runs are saved per item in `outputs/runs/`, and an interrupted run continues where it stopped. `--model_path` loads a local copy of a model. PyTorch needs a CUDA build.
+
+## Results
+
+Test accuracy (%) with five retrieved abstracts, mean over the three query variants:
+
+| Setting | Galactica-6.7B | Pythia-6.9B |
+|---|---|---|
+| No retrieval | 81.5 | 75.5 |
+| BM25, time-restricted | 78.0 | 76.2 |
+| MedCPT, time-restricted | 80.8 | 73.7 |
+| MedCPT + reranking, time-restricted | 79.7 | 75.5 |
+| BM25, all documents | 93.0 | 90.5 |
+| MedCPT, all documents | 94.2 | 89.3 |
+
+Earlier abstracts do not improve accuracy. The rise with all documents comes from retrieving the test article itself.
 
 ## Changes from the proposal
 
@@ -106,11 +125,11 @@ python released_baselines.py --brainbench_dir brainbench_experiments
 | 4 | Initial proposal | Submitted 4 Nov; topic approved |
 | 6 | Final proposal; data cleaning script; released baselines | Done |
 | 6 | PubMed corpus and cited-reference download | Done (16,545 abstracts) |
-| 7 | BM25 and MedCPT indexes with date filtering; zero-shot and BM25 baselines on the development set | Planned |
-| 8 | Result-token scoring with retrieved context; choice of k on the development set | Planned |
-| 9-10 | Test runs, query variants, leakage conditions, ablations, retrieval quality, calibration | Planned |
-| 11 | Hand-judged relevance; error analysis; code package | Planned |
-| 12 | Final report | Planned |
+| 7 | BM25 and MedCPT indexes with date filtering; zero-shot and BM25 baselines on the development set | Done |
+| 8 | Result-token scoring with retrieved context; choice of k on the development set | Done |
+| 9-10 | Test runs, query variants, leakage conditions, ablations, retrieval quality, calibration | Done |
+| 11 | Relevance and change-type labels; error analysis; code package | LLM labels done; human labels and evidence labels open |
+| 12 | Final report | First draft |
 
 ## Licences
 
