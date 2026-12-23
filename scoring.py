@@ -19,6 +19,9 @@ import os
 
 from retrieval import CONDITIONS, read_jsonl
 
+# document files of the retrievers from expand_corpus.py
+DOCS = {"cited_any": "docs_cited_any.jsonl", "bm25_multi": "docs_multi.jsonl", "medcpt_multi": "docs_multi.jsonl"}
+
 
 def join_sentences(sents, result_idx):
     """Abstract text and the character spans of its result sentences."""
@@ -114,7 +117,8 @@ def run_name(k, retriever, query, condition):
 def run(tok, model, model_key, split, k, retriever, query, condition, cfg, limit=None):
     data = cfg["paths"]["processed"]
     items = read_jsonl(f"{data}/{split}.jsonl")[:limit]
-    corpus = {d["pmid"]: d for d in read_jsonl(f"{data}/corpus.jsonl")} if k else {}
+    source = DOCS.get(retriever, "corpus.jsonl")
+    corpus = {d["pmid"]: d for d in read_jsonl(f"{data}/{source}")} if k else {}
     ranks = {r["id"]: r["pmids"] for r in read_jsonl(f"{data}/rankings_{retriever}.jsonl")
              if r["query"] == query and r["condition"] == condition} if k else {}
     folder = os.path.join(cfg["paths"]["runs"], model_key, split)
@@ -139,7 +143,7 @@ if __name__ == "__main__":
     ap.add_argument("--model_path", help="local folder to load instead of the Hugging Face id")
     ap.add_argument("--split", choices=["dev", "test"], default="dev")
     ap.add_argument("--k", type=int, nargs="+", default=[0])
-    ap.add_argument("--retriever", nargs="+", default=["bm25"], choices=["bm25", "medcpt", "rerank", "random", "cited"])
+    ap.add_argument("--retriever", nargs="+", default=["bm25"], choices=["bm25", "medcpt", "rerank", "random", "cited", *DOCS])
     ap.add_argument("--query", nargs="+", default=["Q2"], choices=["Q1", "Q2", "Q3"])
     ap.add_argument("--condition", nargs="+", default=["restricted"], choices=CONDITIONS)
     ap.add_argument("--limit", type=int)
