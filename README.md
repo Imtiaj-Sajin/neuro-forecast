@@ -30,7 +30,11 @@ relevance_sheet.py       sheet for the hand-judged relevance
 relevance_analysis.py    summary of the relevance labels
 error_sheet.py           sheet for the hand categorisation of errors
 error_batches.py         blinded batches for labelling errors
-paper_tables.py          all tables and figures of the report
+controls.py              random and cited papers as control contexts
+token_scores.py          log-probability of every result token
+paper_tables.py          all tables of the report
+figure_method.py         Figure 1 of the report
+figure_results.py        Figures 2 and 3 of the report
 quantise.py              saves a 4-bit copy of a model
 config.json, prompts/    settings and prompt templates
 tests/                   checks of the core functions
@@ -77,7 +81,11 @@ python scoring.py --model galactica --split dev --k 0 1 3 5 --retriever bm25 med
 python prompted.py --model galactica --split dev
 python evaluate.py --split dev            # all tables, from the saved runs
 python retrieval_quality.py --split dev
-python paper_tables.py                    # report tables and figures, after both scripts above with --split test
+python controls.py                        # then scoring.py with --retriever random or cited
+python token_scores.py --model galactica --model_path PATH_TO_4BIT_MODEL
+python paper_tables.py                    # report tables, after evaluate.py and retrieval_quality.py with --split test
+python figure_method.py
+python figure_results.py
 ```
 
 Settings are in `config.json` and prompts in `prompts/`. Scoring runs are saved per item in `outputs/runs/`, and an interrupted run continues where it stopped. `--model_path` loads a local copy of a model. PyTorch needs a CUDA build.
@@ -86,23 +94,28 @@ Settings are in `config.json` and prompts in `prompts/`. Scoring runs are saved 
 
 Test accuracy (%) with five retrieved abstracts, mean over the three query variants:
 
-| Setting | Galactica-6.7B | Pythia-6.9B |
-|---|---|---|
-| No retrieval | 81.5 | 75.5 |
-| BM25, time-restricted | 78.0 | 76.2 |
-| MedCPT, time-restricted | 80.8 | 73.7 |
-| MedCPT + reranking, time-restricted | 79.7 | 75.5 |
-| BM25, all documents | 93.0 | 90.5 |
-| MedCPT, all documents | 94.2 | 89.3 |
+| Setting | Galactica-6.7B | Pythia-6.9B | Mistral-7B-v0.1 (possibly contaminated) |
+|---|---|---|---|
+| No retrieval | 81.5 | 75.5 | 81.5 |
+| Random earlier papers (control) | 79.7 | 75.0 | 80.7 |
+| BM25, time-restricted | 78.0 | 76.2 | 81.3 |
+| MedCPT, time-restricted | 80.8 | 73.7 | 81.3 |
+| MedCPT + reranking, time-restricted | 79.7 | 75.5 | 81.2 |
+| Earlier papers cited by the test article (control) | 81.0 | 76.0 | 84.0 |
+| BM25, all documents except the test article | 78.5 | 75.8 | 82.3 |
+| MedCPT, all documents except the test article | 80.0 | 74.0 | 81.7 |
+| BM25, all documents | 93.0 | 90.5 | 90.3 |
+| MedCPT, all documents | 94.2 | 89.3 | 90.0 |
 
-Earlier abstracts do not improve accuracy. The rise with all documents comes from retrieving the test article itself.
+Retrieved earlier abstracts do not improve accuracy, and random ones do about as well. The large rise with all documents comes from the test article itself. Later papers are seldom retrieved, so their effect is not well tested.
 
 ## Changes from the proposal
 
 - Pythia-6.9B replaces Llama-2-7B, whose weights need manual approval. Pythia was trained on the Pile (released in December 2020), before any test article was published. Llama-2-7B is still reported in the released baselines below.
 
+- Mistral-7B-v0.1, two control contexts and token-level scores were added. BrainGPT was not run.
 - All 100 development articles are also in the test set (with other altered versions, except 8 items), so the development set is not independent. The main results are also reported on the 100 test items outside it, and errors are pooled over the two models on the test set only.
-- Relevance and error categories are first labelled by a language model (`outputs/relevance_llm.csv`); human labels are planned.
+- Relevance and error categories are first labelled by a language model (`outputs/relevance_llm.csv`); human labels are future work.
 
 ## Released baselines
 
@@ -129,7 +142,8 @@ python released_baselines.py --brainbench_dir brainbench_experiments
 | 8 | Result-token scoring with retrieved context; choice of k on the development set | Done |
 | 9-10 | Test runs, query variants, leakage conditions, ablations, retrieval quality, calibration | Done |
 | 11 | Relevance and change-type labels; error analysis; code package | LLM labels done; human labels and evidence labels open |
-| 12 | Final report | First draft |
+| 12 | Control contexts, third model, token-level analysis | Done |
+| 12 | Final report | Second draft |
 
 ## Licences
 
