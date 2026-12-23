@@ -20,6 +20,17 @@ The full plan is in `docs/proposal/CSC5515_G24_Proposal.pdf`.
 ```
 prepare_data.py          data cleaning, PubMed corpus download, cited-reference download
 released_baselines.py    zero-shot accuracy from the released BrainBench perplexities
+retrieval.py             BM25 and MedCPT retrieval with date filtering
+rerank.py                reranking with the MedCPT cross-encoder
+scoring.py               result-token scoring with a causal LLM
+prompted.py              prompted zero-shot baseline
+evaluate.py              result tables from the saved runs
+retrieval_quality.py     relation between cited-reference recall and accuracy
+relevance_sheet.py       sheet for the hand-judged relevance
+error_sheet.py           sheet for the hand categorisation of errors
+quantise.py              saves a 4-bit copy of a model
+config.json, prompts/    settings and prompt templates
+tests/                   checks of the core functions
 requirements.txt
 data/raw/                BrainBench CSV files (downloaded, not committed)
 data/processed/          cleaned test/dev sets, corpus, relevance labels (generated, not committed)
@@ -41,16 +52,33 @@ Optional: set `NCBI_API_KEY` as an environment variable to raise the PubMed rate
 
 ## Data preparation
 
-1. Download the two BrainBench CSV files into `data/raw/` (see `data/raw/README.md`).
-2. Run:
-
 ```
-python prepare_data.py tests  --human data/raw/BrainBench_Human_v0.1.csv --gpt4 data/raw/BrainBench_GPT-4_v0.1.csv
+python prepare_data.py download
+python prepare_data.py tests
 python prepare_data.py corpus --start 2010 --end 2024
 python prepare_data.py refs
 ```
 
 Outputs are written to `data/processed/`.
+
+## Experiments
+
+```
+python tests/test_core.py                 # checks of BM25, the date filter and the result spans
+python retrieval.py bm25
+python retrieval.py medcpt
+python rerank.py                          # after retrieval.py medcpt
+python scoring.py --model galactica --split dev --k 0 1 3 5 --retriever bm25 medcpt --query Q1 Q2 Q3
+python prompted.py --model galactica --split dev
+python evaluate.py --split dev            # all tables, from the saved runs
+python retrieval_quality.py --split dev
+```
+
+Settings are in `config.json` and prompts in `prompts/`. Scoring runs are saved per item in `outputs/runs/`, and an interrupted run continues where it stopped. `--model_path` loads a local copy of a model. PyTorch needs a CUDA build.
+
+## Changes from the proposal
+
+- Pythia-6.9B replaces Llama-2-7B, whose weights need manual approval. Pythia was trained on the Pile (released in December 2020), before any test article was published. Llama-2-7B is still reported in the released baselines below.
 
 ## Released baselines
 
@@ -72,7 +100,7 @@ python released_baselines.py --brainbench_dir brainbench_experiments
 |---|---|---|
 | 4 | Initial proposal | Submitted 4 Nov; topic approved |
 | 6 | Final proposal; data cleaning script; released baselines | Done |
-| 6 | PubMed corpus and cited-reference download | In progress |
+| 6 | PubMed corpus and cited-reference download | Done (16,545 abstracts) |
 | 7 | BM25 and MedCPT indexes with date filtering; zero-shot and BM25 baselines on the development set | Planned |
 | 8 | Result-token scoring with retrieved context; choice of k on the development set | Planned |
 | 9-10 | Test runs, query variants, leakage conditions, ablations, retrieval quality, calibration | Planned |
