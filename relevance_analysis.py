@@ -3,7 +3,8 @@ Summary of the relevance judgements for the top-5 MedCPT documents (Q2, time-res
 
 outputs/relevance_llm.csv holds labels made by a language model. outputs/relevance_human.csv holds the
 author's scores for a sample of the pairs: the first score, made without seeing the model's label, and
-the score after a second look, made with the label known. The practice pair is left out.
+the score after a second look, made with the label known. The practice pair is left out. Round 2 was
+scored after the author had seen the model's labels for round 1.
 Development and test items can come from the same article; the per-study rows keep one item per article.
 
 Usage: python relevance_analysis.py      writes outputs/relevance_summary.csv
@@ -52,8 +53,9 @@ if __name__ == "__main__":
         print(f"  same label {np.mean([a == b for a, b in cross]):.2f}, weighted kappa {kappa(*zip(*cross)):.2f}")
     h = pd.read_csv("outputs/relevance_human.csv", dtype={"pmid": str})
     m = h[h["practice"] == 0].merge(d, on=["item", "pmid"], suffixes=("_human", ""))
-    for name, col in (("first scores", "relevance_human"), ("after second look", "relevance_second_look")):
-        diff = (m[col] - m["relevance"]).abs()
-        print(f"human {name}: {(diff == 0).sum()} of {len(m)} the same, largest difference {diff.max()}, "
-              f"weighted kappa {kappa(m[col], m['relevance']):.2f}, "
-              f"scored 2: human {(m[col] == 2).sum()}, model {(m['relevance'] == 2).sum()}")
+    for name, col, s in (("first scores", "relevance_human", m), ("round 1", "relevance_human", m[m["round"] == 1]),
+                         ("round 2", "relevance_human", m[m["round"] == 2]), ("after second look", "relevance_second_look", m)):
+        diff = (s[col] - s["relevance"]).abs()
+        print(f"human {name}: {(diff == 0).sum()} of {len(s)} the same, largest difference {diff.max()}, "
+              f"weighted kappa {kappa(s[col], s['relevance']):.2f}, scores 0/1/2: "
+              f"human {[int((s[col] == v).sum()) for v in (0, 1, 2)]}, model {[int((s['relevance'] == v).sum()) for v in (0, 1, 2)]}")
