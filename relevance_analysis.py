@@ -1,8 +1,9 @@
 """
 Summary of the relevance judgements for the top-5 MedCPT documents (Q2, time-restricted).
 
-outputs/relevance_llm.csv holds labels made by a language model. If the human sheet
-data/processed/relevance_sheet.csv is filled in, the agreement between the two is reported too.
+outputs/relevance_llm.csv holds labels made by a language model. outputs/relevance_human.csv holds the
+author's scores for a sample of the pairs: the first score, made without seeing the model's label, and
+the score after a second look, made with the label known. The practice pair is left out.
 Development and test items can come from the same article; the per-study rows keep one item per article.
 
 Usage: python relevance_analysis.py      writes outputs/relevance_summary.csv
@@ -49,8 +50,10 @@ if __name__ == "__main__":
     print(f"{dup.ngroups} study-document pairs judged twice, {len(cross)} of them by different judges")
     if cross:
         print(f"  same label {np.mean([a == b for a, b in cross]):.2f}, weighted kappa {kappa(*zip(*cross)):.2f}")
-    h = pd.read_csv("data/processed/relevance_sheet.csv", encoding="utf-8-sig", dtype={"pmid": str})
-    m = h.dropna(subset=["relevance_0_1_2"]).merge(d, on=["item", "pmid"])
-    if len(m):
-        print(f"human labels: {len(m)}, same label {(m.relevance_0_1_2 == m.relevance).mean():.2f}, "
-              f"weighted kappa {kappa(m.relevance_0_1_2, m.relevance):.2f}")
+    h = pd.read_csv("outputs/relevance_human.csv", dtype={"pmid": str})
+    m = h[h["practice"] == 0].merge(d, on=["item", "pmid"], suffixes=("_human", ""))
+    for name, col in (("first scores", "relevance_human"), ("after second look", "relevance_second_look")):
+        diff = (m[col] - m["relevance"]).abs()
+        print(f"human {name}: {(diff == 0).sum()} of {len(m)} the same, largest difference {diff.max()}, "
+              f"weighted kappa {kappa(m[col], m['relevance']):.2f}, "
+              f"scored 2: human {(m[col] == 2).sum()}, model {(m['relevance'] == 2).sum()}")
