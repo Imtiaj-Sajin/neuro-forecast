@@ -120,7 +120,7 @@ Retrieved earlier abstracts do not reliably improve accuracy, with one journal o
 
 - Mistral-7B-v0.1, two control contexts, a corpus of 20 journals and token-level scores were added. BrainGPT was not run.
 - All 100 development articles are also in the test set (with other altered versions, except 8 items), so the development set is not independent. The main results are also reported on the 100 test items outside it, and errors are pooled over the two models on the test set only.
-- Relevance and error categories are first labelled by a language model (`outputs/relevance_llm.csv`); the author scored 29 pairs as a check (`outputs/relevance_human.csv`); further human labels are future work.
+- Relevance and error categories are first labelled by a language model (`outputs/relevance_llm.csv`); the author scored 49 pairs as a check (`outputs/relevance_human.csv`); further human labels are future work.
 
 ## Released baselines
 
