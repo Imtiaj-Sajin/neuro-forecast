@@ -4,7 +4,7 @@ Summary of the relevance judgements for the top-5 MedCPT documents (Q2, time-res
 outputs/relevance_llm.csv holds labels made by a language model. outputs/relevance_human.csv holds the
 author's scores for a sample of the pairs: the first score, made without seeing the model's label, and
 the score after a second look, made with the label known. The practice pair is left out. Round 2 was
-scored after the author had seen the model's labels for round 1.
+scored after the author had seen the model's labels for round 1, and round 3 after those for rounds 1 and 2.
 Development and test items can come from the same article; the per-study rows keep one item per article.
 
 Usage: python relevance_analysis.py      writes outputs/relevance_summary.csv
@@ -54,7 +54,8 @@ if __name__ == "__main__":
     h = pd.read_csv("outputs/relevance_human.csv", dtype={"pmid": str})
     m = h[h["practice"] == 0].merge(d, on=["item", "pmid"], suffixes=("_human", ""))
     for name, col, s in (("first scores", "relevance_human", m), ("round 1", "relevance_human", m[m["round"] == 1]),
-                         ("round 2", "relevance_human", m[m["round"] == 2]), ("after second look", "relevance_second_look", m)):
+                         ("round 2", "relevance_human", m[m["round"] == 2]),
+                         ("round 3", "relevance_human", m[m["round"] == 3]), ("after second look", "relevance_second_look", m)):
         diff = (s[col] - s["relevance"]).abs()
         print(f"human {name}: {(diff == 0).sum()} of {len(s)} the same, largest difference {diff.max()}, "
               f"weighted kappa {kappa(s[col], s['relevance']):.2f}, scores 0/1/2: "
