@@ -3,7 +3,7 @@ Zero-shot BrainBench accuracy computed from the perplexities released by the Bra
 
 The original rule picks the abstract version with the lower perplexity over the whole abstract,
 without retrieval. This script reads the released results and reports accuracy and error counts
-on the 200 human-written test items (Table 3 of the final proposal).
+on the 200 human-written test items.
 
 Usage
   git clone --depth 1 https://github.com/braingpt-lovelab/brainbench_experiments

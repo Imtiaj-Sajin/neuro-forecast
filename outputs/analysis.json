@@ -1,0 +1,1931 @@
+{
+ "accuracy/galactica/none/none/all_items": {
+  "mean": 81.5,
+  "sd": null,
+  "gain": 0.0,
+  "low": 0.0,
+  "high": 0.0,
+  "auroc": 0.7396783286353839,
+  "runs": [
+   81.5
+  ]
+ },
+ "accuracy/galactica/none/none/outside_dev": {
+  "mean": 84.0,
+  "sd": null,
+  "gain": 0.0,
+  "low": 0.0,
+  "high": 0.0,
+  "auroc": 0.8177083333333334,
+  "runs": [
+   84.0
+  ]
+ },
+ "accuracy/galactica/random/restricted/all_items": {
+  "mean": 79.66666666666667,
+  "sd": 1.2583057392117918,
+  "gain": -1.833333333333334,
+  "low": -5.333333333333334,
+  "high": 1.4999999999999993,
+  "auroc": 0.7335695962513628,
+  "runs": [
+   79.5,
+   78.5,
+   81.0
+  ]
+ },
+ "accuracy/galactica/random/restricted/outside_dev": {
+  "mean": 83.0,
+  "sd": 2.0,
+  "gain": -1.0000000000000004,
+  "low": -5.333333333333334,
+  "high": 3.3333333333333326,
+  "auroc": 0.7787428919131788,
+  "runs": [
+   83.0,
+   81.0,
+   85.0
+  ]
+ },
+ "accuracy/galactica/bm25/restricted/all_items": {
+  "mean": 78.0,
+  "sd": 1.3228756555322954,
+  "gain": -3.5,
+  "low": -6.666666666666668,
+  "high": -0.5000000000000001,
+  "auroc": 0.7698168158610686,
+  "runs": [
+   78.5,
+   76.5,
+   79.0
+  ]
+ },
+ "accuracy/galactica/bm25/restricted/outside_dev": {
+  "mean": 80.66666666666667,
+  "sd": 2.3094010767585034,
+  "gain": -3.333333333333334,
+  "low": -7.666666666666668,
+  "high": 0.6666666666666665,
+  "auroc": 0.8107008167983777,
+  "runs": [
+   82.0,
+   78.0,
+   82.0
+  ]
+ },
+ "accuracy/galactica/medcpt/restricted/all_items": {
+  "mean": 80.83333333333333,
+  "sd": 2.081665999466133,
+  "gain": -0.6666666666666669,
+  "low": -3.004166666666664,
+  "high": 1.6666666666666665,
+  "auroc": 0.7361551624232273,
+  "runs": [
+   81.5,
+   82.5,
+   78.5
+  ]
+ },
+ "accuracy/galactica/medcpt/restricted/outside_dev": {
+  "mean": 84.0,
+  "sd": 1.0,
+  "gain": -1.4210854715202004e-16,
+  "low": -2.6666666666666674,
+  "high": 2.666666666666666,
+  "auroc": 0.7824713138267354,
+  "runs": [
+   84.0,
+   85.0,
+   83.0
+  ]
+ },
+ "accuracy/galactica/rerank/restricted/all_items": {
+  "mean": 79.66666666666667,
+  "sd": 1.0408329997330665,
+  "gain": -1.8333333333333337,
+  "low": -4.333333333333334,
+  "high": 0.6666666666666663,
+  "auroc": 0.7522346237420252,
+  "runs": [
+   80.0,
+   80.5,
+   78.5
+  ]
+ },
+ "accuracy/galactica/rerank/restricted/outside_dev": {
+  "mean": 83.33333333333333,
+  "sd": 1.1547005383792517,
+  "gain": -0.6666666666666669,
+  "low": -3.0000000000000004,
+  "high": 1.6666666666666663,
+  "auroc": 0.8056583914053426,
+  "runs": [
+   84.0,
+   84.0,
+   82.0
+  ]
+ },
+ "accuracy/galactica/cited/restricted/all_items": {
+  "mean": 81.0,
+  "sd": null,
+  "gain": -0.5,
+  "low": -3.5,
+  "high": 3.0,
+  "auroc": 0.7290448343079922,
+  "runs": [
+   81.0
+  ]
+ },
+ "accuracy/galactica/cited/restricted/outside_dev": {
+  "mean": 84.0,
+  "sd": null,
+  "gain": 0.0,
+  "low": -3.0,
+  "high": 3.0,
+  "auroc": 0.7425595238095238,
+  "runs": [
+   84.0
+  ]
+ },
+ "accuracy/galactica/bm25_multi/restricted/all_items": {
+  "mean": 77.83333333333333,
+  "sd": 1.2583057392117918,
+  "gain": -3.6666666666666674,
+  "low": -7.000000000000001,
+  "high": -0.33333333333333415,
+  "auroc": 0.7866717755364165,
+  "runs": [
+   78.0,
+   76.5,
+   79.0
+  ]
+ },
+ "accuracy/galactica/bm25_multi/restricted/outside_dev": {
+  "mean": 82.66666666666667,
+  "sd": 2.081665999466133,
+  "gain": -1.3333333333333337,
+  "low": -4.666666666666668,
+  "high": 2.0,
+  "auroc": 0.7984684198407171,
+  "runs": [
+   81.0,
+   82.0,
+   85.0
+  ]
+ },
+ "accuracy/galactica/medcpt_multi/restricted/all_items": {
+  "mean": 78.0,
+  "sd": 1.3228756555322954,
+  "gain": -3.5,
+  "low": -6.5,
+  "high": -0.8333333333333337,
+  "auroc": 0.7751871637569209,
+  "runs": [
+   78.5,
+   79.0,
+   76.5
+  ]
+ },
+ "accuracy/galactica/medcpt_multi/restricted/outside_dev": {
+  "mean": 81.66666666666667,
+  "sd": 0.5773502691896257,
+  "gain": -2.333333333333334,
+  "low": -5.000000000000001,
+  "high": 0.3333333333333331,
+  "auroc": 0.8121166737983169,
+  "runs": [
+   81.0,
+   82.0,
+   82.0
+  ]
+ },
+ "accuracy/galactica/cited_any/restricted/all_items": {
+  "mean": 80.0,
+  "sd": null,
+  "gain": -1.5,
+  "low": -5.0,
+  "high": 2.0,
+  "auroc": 0.765,
+  "runs": [
+   80.0
+  ]
+ },
+ "accuracy/galactica/cited_any/restricted/outside_dev": {
+  "mean": 87.0,
+  "sd": null,
+  "gain": 3.0,
+  "low": -1.0,
+  "high": 8.0,
+  "auroc": 0.7948717948717948,
+  "runs": [
+   87.0
+  ]
+ },
+ "accuracy/galactica/bm25/no_self/all_items": {
+  "mean": 78.5,
+  "sd": 0.5,
+  "gain": -3.0000000000000004,
+  "low": -6.0,
+  "high": -0.16666666666666693,
+  "auroc": 0.7637827515328083,
+  "runs": [
+   78.0,
+   78.5,
+   79.0
+  ]
+ },
+ "accuracy/galactica/bm25/no_self/outside_dev": {
+  "mean": 81.66666666666667,
+  "sd": 1.1547005383792517,
+  "gain": -2.333333333333334,
+  "low": -6.333333333333334,
+  "high": 1.333333333333333,
+  "auroc": 0.7986629083317177,
+  "runs": [
+   81.0,
+   81.0,
+   83.0
+  ]
+ },
+ "accuracy/galactica/medcpt/no_self/all_items": {
+  "mean": 80.0,
+  "sd": 0.5,
+  "gain": -1.5000000000000007,
+  "low": -4.166666666666667,
+  "high": 0.8333333333333331,
+  "auroc": 0.7531044927796721,
+  "runs": [
+   80.5,
+   80.0,
+   79.5
+  ]
+ },
+ "accuracy/galactica/medcpt/no_self/outside_dev": {
+  "mean": 83.66666666666667,
+  "sd": 0.5773502691896257,
+  "gain": -0.3333333333333337,
+  "low": -3.333333333333334,
+  "high": 2.333333333333333,
+  "auroc": 0.7910672803257849,
+  "runs": [
+   83.0,
+   84.0,
+   84.0
+  ]
+ },
+ "accuracy/galactica/bm25/all/all_items": {
+  "mean": 93.0,
+  "sd": 0.5,
+  "gain": 11.5,
+  "low": 6.333333333333332,
+  "high": 17.0,
+  "auroc": 0.9429768260698053,
+  "runs": [
+   93.5,
+   93.0,
+   92.5
+  ]
+ },
+ "accuracy/galactica/bm25/all/outside_dev": {
+  "mean": 91.66666666666667,
+  "sd": 0.5773502691896257,
+  "gain": 7.666666666666666,
+  "low": 1.3333333333333328,
+  "high": 14.666666666666668,
+  "auroc": 0.9581220912742653,
+  "runs": [
+   92.0,
+   91.0,
+   92.0
+  ]
+ },
+ "accuracy/galactica/medcpt/all/all_items": {
+  "mean": 94.16666666666667,
+  "sd": 0.2886751345948129,
+  "gain": 12.666666666666664,
+  "low": 7.5,
+  "high": 18.0,
+  "auroc": 0.9167193293966344,
+  "runs": [
+   94.0,
+   94.5,
+   94.0
+  ]
+ },
+ "accuracy/galactica/medcpt/all/outside_dev": {
+  "mean": 91.66666666666667,
+  "sd": 0.5773502691896257,
+  "gain": 7.666666666666666,
+  "low": 1.3333333333333328,
+  "high": 15.0,
+  "auroc": 0.9488467953141866,
+  "runs": [
+   91.0,
+   92.0,
+   92.0
+  ]
+ },
+ "span/result/galactica/none/none": {
+  "mean": 81.5,
+  "sd": null,
+  "gain": 0.0,
+  "low": 0.0,
+  "high": 0.0,
+  "auroc": 0.7396783286353839,
+  "runs": [
+   81.5
+  ]
+ },
+ "span/result/galactica/bm25/restricted": {
+  "mean": 78.0,
+  "sd": 1.3228756555322954,
+  "gain": -3.5,
+  "low": -6.666666666666668,
+  "high": -0.5000000000000001,
+  "auroc": 0.7698168158610686,
+  "runs": [
+   78.5,
+   76.5,
+   79.0
+  ]
+ },
+ "span/result/galactica/bm25/all": {
+  "mean": 93.0,
+  "sd": 0.5,
+  "gain": 11.5,
+  "low": 6.333333333333332,
+  "high": 17.0,
+  "auroc": 0.9429768260698053,
+  "runs": [
+   93.5,
+   93.0,
+   92.5
+  ]
+ },
+ "span/result/galactica/medcpt/restricted": {
+  "mean": 80.83333333333333,
+  "sd": 2.081665999466133,
+  "gain": -0.6666666666666669,
+  "low": -3.004166666666664,
+  "high": 1.6666666666666665,
+  "auroc": 0.7361551624232273,
+  "runs": [
+   81.5,
+   82.5,
+   78.5
+  ]
+ },
+ "span/result/galactica/medcpt/all": {
+  "mean": 94.16666666666667,
+  "sd": 0.2886751345948129,
+  "gain": 12.666666666666664,
+  "low": 7.5,
+  "high": 18.0,
+  "auroc": 0.9167193293966344,
+  "runs": [
+   94.0,
+   94.5,
+   94.0
+  ]
+ },
+ "span/diff/galactica/none/none": {
+  "mean": 72.5,
+  "sd": null,
+  "gain": 0.0,
+  "low": 0.0,
+  "high": 0.0,
+  "auroc": 0.7205015673981191,
+  "runs": [
+   72.5
+  ]
+ },
+ "span/diff/galactica/bm25/restricted": {
+  "mean": 72.33333333333333,
+  "sd": 0.7637626158259734,
+  "gain": -0.16666666666666693,
+  "low": -3.0000000000000004,
+  "high": 2.666666666666666,
+  "auroc": 0.6892569701347432,
+  "runs": [
+   73.0,
+   71.5,
+   72.5
+  ]
+ },
+ "span/diff/galactica/bm25/all": {
+  "mean": 89.5,
+  "sd": 0.5,
+  "gain": 17.0,
+  "low": 11.5,
+  "high": 22.83333333333333,
+  "auroc": 0.8611438503782048,
+  "runs": [
+   89.0,
+   90.0,
+   89.5
+  ]
+ },
+ "span/diff/galactica/medcpt/restricted": {
+  "mean": 75.0,
+  "sd": 0.5,
+  "gain": 2.4999999999999996,
+  "low": -1.4210854715202004e-16,
+  "high": 5.170833333333272,
+  "auroc": 0.6506259771805073,
+  "runs": [
+   75.5,
+   75.0,
+   74.5
+  ]
+ },
+ "span/diff/galactica/medcpt/all": {
+  "mean": 91.16666666666667,
+  "sd": 0.7637626158259733,
+  "gain": 18.666666666666664,
+  "low": 13.166666666666664,
+  "high": 24.66666666666666,
+  "auroc": 0.83068614635265,
+  "runs": [
+   91.0,
+   92.0,
+   90.5
+  ]
+ },
+ "span/whole/galactica/none/none": {
+  "mean": 82.0,
+  "sd": null,
+  "gain": 0.0,
+  "low": 0.0,
+  "high": 0.0,
+  "auroc": 0.8004742547425474,
+  "runs": [
+   82.0
+  ]
+ },
+ "span/whole/galactica/bm25/restricted": {
+  "mean": 81.16666666666667,
+  "sd": 1.0408329997330665,
+  "gain": -0.8333333333333337,
+  "low": -3.833333333333334,
+  "high": 2.166666666666666,
+  "auroc": 0.7847053032991468,
+  "runs": [
+   82.0,
+   80.0,
+   81.5
+  ]
+ },
+ "span/whole/galactica/bm25/all": {
+  "mean": 93.5,
+  "sd": 0.5,
+  "gain": 11.5,
+  "low": 6.5,
+  "high": 16.833333333333332,
+  "auroc": 0.9456160420117383,
+  "runs": [
+   93.5,
+   94.0,
+   93.0
+  ]
+ },
+ "span/whole/galactica/medcpt/restricted": {
+  "mean": 81.83333333333333,
+  "sd": 1.2583057392117918,
+  "gain": -0.166666666666667,
+  "low": -3.0,
+  "high": 2.6666666666666656,
+  "auroc": 0.7849296193440501,
+  "runs": [
+   82.0,
+   83.0,
+   80.5
+  ]
+ },
+ "span/whole/galactica/medcpt/all": {
+  "mean": 94.5,
+  "sd": 0.8660254037844386,
+  "gain": 12.5,
+  "low": 7.5,
+  "high": 17.666666666666664,
+  "auroc": 0.9287988482106129,
+  "runs": [
+   93.5,
+   95.0,
+   95.0
+  ]
+ },
+ "accuracy/pythia/none/none/all_items": {
+  "mean": 75.5,
+  "sd": null,
+  "gain": 0.0,
+  "low": 0.0,
+  "high": 0.0,
+  "auroc": 0.6756318421408298,
+  "runs": [
+   75.5
+  ]
+ },
+ "accuracy/pythia/none/none/outside_dev": {
+  "mean": 78.0,
+  "sd": null,
+  "gain": 0.0,
+  "low": 0.0,
+  "high": 0.0,
+  "auroc": 0.6369463869463869,
+  "runs": [
+   78.0
+  ]
+ },
+ "accuracy/pythia/random/restricted/all_items": {
+  "mean": 75.0,
+  "sd": 1.0,
+  "gain": -0.5000000000000003,
+  "low": -3.0,
+  "high": 1.833333333333333,
+  "auroc": 0.6975413191025033,
+  "runs": [
+   75.0,
+   74.0,
+   76.0
+  ]
+ },
+ "accuracy/pythia/random/restricted/outside_dev": {
+  "mean": 78.33333333333333,
+  "sd": 0.5773502691896257,
+  "gain": 0.33333333333333315,
+  "low": -1.3333333333333335,
+  "high": 2.333333333333333,
+  "auroc": 0.6501160583439064,
+  "runs": [
+   79.0,
+   78.0,
+   78.0
+  ]
+ },
+ "accuracy/pythia/bm25/restricted/all_items": {
+  "mean": 76.16666666666667,
+  "sd": 1.1547005383792517,
+  "gain": 0.6666666666666663,
+  "low": -2.0000000000000004,
+  "high": 3.4999999999999996,
+  "auroc": 0.6599849215956886,
+  "runs": [
+   77.5,
+   75.5,
+   75.5
+  ]
+ },
+ "accuracy/pythia/bm25/restricted/outside_dev": {
+  "mean": 78.0,
+  "sd": 1.0,
+  "gain": -2.1316282072803005e-16,
+  "low": -2.666666666666667,
+  "high": 2.9999999999999996,
+  "auroc": 0.6324913849679948,
+  "runs": [
+   79.0,
+   77.0,
+   78.0
+  ]
+ },
+ "accuracy/pythia/medcpt/restricted/all_items": {
+  "mean": 73.66666666666667,
+  "sd": 1.0408329997330665,
+  "gain": -1.8333333333333337,
+  "low": -5.166666666666668,
+  "high": 1.333333333333333,
+  "auroc": 0.6905631838181153,
+  "runs": [
+   74.5,
+   74.0,
+   72.5
+  ]
+ },
+ "accuracy/pythia/medcpt/restricted/outside_dev": {
+  "mean": 77.0,
+  "sd": 0.0,
+  "gain": -1.0000000000000002,
+  "low": -5.0,
+  "high": 2.666666666666666,
+  "auroc": 0.6514210427253905,
+  "runs": [
+   77.0,
+   77.0,
+   77.0
+  ]
+ },
+ "accuracy/pythia/rerank/restricted/all_items": {
+  "mean": 75.5,
+  "sd": 1.7320508075688772,
+  "gain": -3.552713678800501e-16,
+  "low": -3.0,
+  "high": 2.9999999999999996,
+  "auroc": 0.6852711897103987,
+  "runs": [
+   74.5,
+   77.5,
+   74.5
+  ]
+ },
+ "accuracy/pythia/rerank/restricted/outside_dev": {
+  "mean": 78.0,
+  "sd": 1.7320508075688772,
+  "gain": -2.842170943040401e-16,
+  "low": -2.6666666666666674,
+  "high": 3.0,
+  "auroc": 0.6563296426720812,
+  "runs": [
+   76.0,
+   79.0,
+   79.0
+  ]
+ },
+ "accuracy/pythia/cited/restricted/all_items": {
+  "mean": 76.0,
+  "sd": null,
+  "gain": 0.5,
+  "low": -2.0,
+  "high": 3.0,
+  "auroc": 0.6768092105263158,
+  "runs": [
+   76.0
+  ]
+ },
+ "accuracy/pythia/cited/restricted/outside_dev": {
+  "mean": 79.0,
+  "sd": null,
+  "gain": 1.0,
+  "low": 0.0,
+  "high": 3.0,
+  "auroc": 0.6274864376130199,
+  "runs": [
+   79.0
+  ]
+ },
+ "accuracy/pythia/bm25_multi/restricted/all_items": {
+  "mean": 76.16666666666667,
+  "sd": 0.5773502691896257,
+  "gain": 0.6666666666666663,
+  "low": -1.8333333333333337,
+  "high": 3.166666666666666,
+  "auroc": 0.6691537260247201,
+  "runs": [
+   75.5,
+   76.5,
+   76.5
+  ]
+ },
+ "accuracy/pythia/bm25_multi/restricted/outside_dev": {
+  "mean": 78.66666666666667,
+  "sd": 0.5773502691896257,
+  "gain": 0.6666666666666664,
+  "low": -2.333333333333334,
+  "high": 3.9999999999999996,
+  "auroc": 0.6391460157282943,
+  "runs": [
+   79.0,
+   79.0,
+   78.0
+  ]
+ },
+ "accuracy/pythia/medcpt_multi/restricted/all_items": {
+  "mean": 75.83333333333333,
+  "sd": 0.7637626158259733,
+  "gain": 0.3333333333333329,
+  "low": -2.5000000000000004,
+  "high": 3.166666666666666,
+  "auroc": 0.6738181804375353,
+  "runs": [
+   76.5,
+   76.0,
+   75.0
+  ]
+ },
+ "accuracy/pythia/medcpt_multi/restricted/outside_dev": {
+  "mean": 79.0,
+  "sd": 1.0,
+  "gain": 0.9999999999999996,
+  "low": -2.0000000000000004,
+  "high": 4.333333333333332,
+  "auroc": 0.6303107809911607,
+  "runs": [
+   80.0,
+   78.0,
+   79.0
+  ]
+ },
+ "accuracy/pythia/cited_any/restricted/all_items": {
+  "mean": 75.0,
+  "sd": null,
+  "gain": -0.5,
+  "low": -4.5,
+  "high": 3.5,
+  "auroc": 0.7086666666666667,
+  "runs": [
+   75.0
+  ]
+ },
+ "accuracy/pythia/cited_any/restricted/outside_dev": {
+  "mean": 77.0,
+  "sd": null,
+  "gain": -1.0,
+  "low": -6.0,
+  "high": 4.0,
+  "auroc": 0.7131564088085828,
+  "runs": [
+   77.0
+  ]
+ },
+ "accuracy/pythia/bm25/no_self/all_items": {
+  "mean": 75.83333333333333,
+  "sd": 1.5275252316519468,
+  "gain": 0.333333333333333,
+  "low": -2.5000000000000004,
+  "high": 3.166666666666666,
+  "auroc": 0.6677389123169576,
+  "runs": [
+   77.5,
+   75.5,
+   74.5
+  ]
+ },
+ "accuracy/pythia/bm25/no_self/outside_dev": {
+  "mean": 77.66666666666667,
+  "sd": 1.1547005383792517,
+  "gain": -0.3333333333333337,
+  "low": -3.0,
+  "high": 2.0083333333332116,
+  "auroc": 0.6461803346778581,
+  "runs": [
+   79.0,
+   77.0,
+   77.0
+  ]
+ },
+ "accuracy/pythia/medcpt/no_self/all_items": {
+  "mean": 74.0,
+  "sd": 0.5,
+  "gain": -1.5000000000000002,
+  "low": -4.833333333333334,
+  "high": 1.6666666666666663,
+  "auroc": 0.690355593553662,
+  "runs": [
+   73.5,
+   74.5,
+   74.0
+  ]
+ },
+ "accuracy/pythia/medcpt/no_self/outside_dev": {
+  "mean": 76.66666666666667,
+  "sd": 1.5275252316519468,
+  "gain": -1.3333333333333337,
+  "low": -5.333333333333334,
+  "high": 2.333333333333333,
+  "auroc": 0.6586098404011448,
+  "runs": [
+   75.0,
+   77.0,
+   78.0
+  ]
+ },
+ "accuracy/pythia/bm25/all/all_items": {
+  "mean": 90.5,
+  "sd": 0.0,
+  "gain": 15.0,
+  "low": 10.0,
+  "high": 20.166666666666664,
+  "auroc": 0.8272753707473104,
+  "runs": [
+   90.5,
+   90.5,
+   90.5
+  ]
+ },
+ "accuracy/pythia/bm25/all/outside_dev": {
+  "mean": 90.33333333333333,
+  "sd": 0.5773502691896257,
+  "gain": 12.333333333333332,
+  "low": 6.333333333333332,
+  "high": 19.33333333333333,
+  "auroc": 0.806955636955637,
+  "runs": [
+   90.0,
+   91.0,
+   90.0
+  ]
+ },
+ "accuracy/pythia/medcpt/all/all_items": {
+  "mean": 89.33333333333333,
+  "sd": 1.1547005383792517,
+  "gain": 13.833333333333332,
+  "low": 9.0,
+  "high": 18.833333333333332,
+  "auroc": 0.858788930976431,
+  "runs": [
+   90.0,
+   90.0,
+   88.0
+  ]
+ },
+ "accuracy/pythia/medcpt/all/outside_dev": {
+  "mean": 89.33333333333333,
+  "sd": 1.1547005383792517,
+  "gain": 11.333333333333336,
+  "low": 5.333333333333332,
+  "high": 18.0,
+  "auroc": 0.8317718855218855,
+  "runs": [
+   90.0,
+   90.0,
+   88.0
+  ]
+ },
+ "span/result/pythia/none/none": {
+  "mean": 75.5,
+  "sd": null,
+  "gain": 0.0,
+  "low": 0.0,
+  "high": 0.0,
+  "auroc": 0.6756318421408298,
+  "runs": [
+   75.5
+  ]
+ },
+ "span/result/pythia/bm25/restricted": {
+  "mean": 76.16666666666667,
+  "sd": 1.1547005383792517,
+  "gain": 0.6666666666666663,
+  "low": -2.0000000000000004,
+  "high": 3.4999999999999996,
+  "auroc": 0.6599849215956886,
+  "runs": [
+   77.5,
+   75.5,
+   75.5
+  ]
+ },
+ "span/result/pythia/bm25/all": {
+  "mean": 90.5,
+  "sd": 0.0,
+  "gain": 15.0,
+  "low": 10.0,
+  "high": 20.166666666666664,
+  "auroc": 0.8272753707473104,
+  "runs": [
+   90.5,
+   90.5,
+   90.5
+  ]
+ },
+ "span/result/pythia/medcpt/restricted": {
+  "mean": 73.66666666666667,
+  "sd": 1.0408329997330665,
+  "gain": -1.8333333333333337,
+  "low": -5.166666666666668,
+  "high": 1.333333333333333,
+  "auroc": 0.6905631838181153,
+  "runs": [
+   74.5,
+   74.0,
+   72.5
+  ]
+ },
+ "span/result/pythia/medcpt/all": {
+  "mean": 89.33333333333333,
+  "sd": 1.1547005383792517,
+  "gain": 13.833333333333332,
+  "low": 9.0,
+  "high": 18.833333333333332,
+  "auroc": 0.858788930976431,
+  "runs": [
+   90.0,
+   90.0,
+   88.0
+  ]
+ },
+ "span/diff/pythia/none/none": {
+  "mean": 72.0,
+  "sd": null,
+  "gain": 0.0,
+  "low": 0.0,
+  "high": 0.0,
+  "auroc": 0.6173115079365079,
+  "runs": [
+   72.0
+  ]
+ },
+ "span/diff/pythia/bm25/restricted": {
+  "mean": 71.66666666666667,
+  "sd": 2.0207259421636903,
+  "gain": -0.3333333333333337,
+  "low": -3.333333333333334,
+  "high": 2.666666666666666,
+  "auroc": 0.6154172562458397,
+  "runs": [
+   72.0,
+   73.5,
+   69.5
+  ]
+ },
+ "span/diff/pythia/bm25/all": {
+  "mean": 88.33333333333333,
+  "sd": 0.7637626158259734,
+  "gain": 16.333333333333332,
+  "low": 11.0,
+  "high": 22.0,
+  "auroc": 0.8306679747053639,
+  "runs": [
+   87.5,
+   89.0,
+   88.5
+  ]
+ },
+ "span/diff/pythia/medcpt/restricted": {
+  "mean": 71.16666666666667,
+  "sd": 0.7637626158259733,
+  "gain": -0.8333333333333337,
+  "low": -4.000000000000001,
+  "high": 2.166666666666666,
+  "auroc": 0.6135352119560745,
+  "runs": [
+   71.0,
+   72.0,
+   70.5
+  ]
+ },
+ "span/diff/pythia/medcpt/all": {
+  "mean": 88.0,
+  "sd": 0.5,
+  "gain": 16.0,
+  "low": 10.666666666666664,
+  "high": 21.666666666666664,
+  "auroc": 0.8384913814027207,
+  "runs": [
+   88.5,
+   88.0,
+   87.5
+  ]
+ },
+ "span/whole/pythia/none/none": {
+  "mean": 76.5,
+  "sd": null,
+  "gain": 0.0,
+  "low": 0.0,
+  "high": 0.0,
+  "auroc": 0.72090112640801,
+  "runs": [
+   76.5
+  ]
+ },
+ "span/whole/pythia/bm25/restricted": {
+  "mean": 75.66666666666667,
+  "sd": 1.0408329997330665,
+  "gain": -0.8333333333333338,
+  "low": -3.6666666666666674,
+  "high": 1.9999999999999998,
+  "auroc": 0.7535981848729532,
+  "runs": [
+   76.5,
+   76.0,
+   74.5
+  ]
+ },
+ "span/whole/pythia/bm25/all": {
+  "mean": 91.16666666666667,
+  "sd": 0.2886751345948129,
+  "gain": 14.666666666666664,
+  "low": 10.0,
+  "high": 19.666666666666664,
+  "auroc": 0.907414079545227,
+  "runs": [
+   91.0,
+   91.0,
+   91.5
+  ]
+ },
+ "span/whole/pythia/medcpt/restricted": {
+  "mean": 74.0,
+  "sd": 1.3228756555322954,
+  "gain": -2.500000000000001,
+  "low": -6.0,
+  "high": 0.8333333333333328,
+  "auroc": 0.7424997128137437,
+  "runs": [
+   75.5,
+   73.5,
+   73.0
+  ]
+ },
+ "span/whole/pythia/medcpt/all": {
+  "mean": 90.5,
+  "sd": 0.5,
+  "gain": 14.0,
+  "low": 9.333333333333332,
+  "high": 19.0,
+  "auroc": 0.9217909050498466,
+  "runs": [
+   91.0,
+   90.5,
+   90.0
+  ]
+ },
+ "accuracy/mistral/none/none/all_items": {
+  "mean": 81.5,
+  "sd": null,
+  "gain": 0.0,
+  "low": 0.0,
+  "high": 0.0,
+  "auroc": 0.752943127176256,
+  "runs": [
+   81.5
+  ]
+ },
+ "accuracy/mistral/none/none/outside_dev": {
+  "mean": 82.0,
+  "sd": null,
+  "gain": 0.0,
+  "low": 0.0,
+  "high": 0.0,
+  "auroc": 0.8123306233062331,
+  "runs": [
+   82.0
+  ]
+ },
+ "accuracy/mistral/random/restricted/all_items": {
+  "mean": 80.66666666666667,
+  "sd": 1.0408329997330665,
+  "gain": -0.8333333333333338,
+  "low": -3.5000000000000004,
+  "high": 1.833333333333333,
+  "auroc": 0.7529756491366625,
+  "runs": [
+   79.5,
+   81.0,
+   81.5
+  ]
+ },
+ "accuracy/mistral/random/restricted/outside_dev": {
+  "mean": 81.33333333333333,
+  "sd": 2.0816659994661326,
+  "gain": -0.6666666666666669,
+  "low": -5.000000000000001,
+  "high": 3.666666666666666,
+  "auroc": 0.8052553445445136,
+  "runs": [
+   79.0,
+   83.0,
+   82.0
+  ]
+ },
+ "accuracy/mistral/bm25/restricted/all_items": {
+  "mean": 81.33333333333333,
+  "sd": 0.2886751345948129,
+  "gain": -0.16666666666666685,
+  "low": -3.0,
+  "high": 2.504166666666606,
+  "auroc": 0.7517482951325739,
+  "runs": [
+   81.5,
+   81.5,
+   81.0
+  ]
+ },
+ "accuracy/mistral/bm25/restricted/outside_dev": {
+  "mean": 80.33333333333333,
+  "sd": 1.1547005383792517,
+  "gain": -1.666666666666667,
+  "low": -5.666666666666668,
+  "high": 2.333333333333333,
+  "auroc": 0.8345085247890784,
+  "runs": [
+   81.0,
+   81.0,
+   79.0
+  ]
+ },
+ "accuracy/mistral/medcpt/restricted/all_items": {
+  "mean": 81.33333333333333,
+  "sd": 1.5275252316519468,
+  "gain": -0.166666666666667,
+  "low": -2.666666666666667,
+  "high": 2.333333333333333,
+  "auroc": 0.750692320269113,
+  "runs": [
+   81.0,
+   80.0,
+   83.0
+  ]
+ },
+ "accuracy/mistral/medcpt/restricted/outside_dev": {
+  "mean": 81.66666666666667,
+  "sd": 1.5275252316519468,
+  "gain": -0.3333333333333337,
+  "low": -4.000000000000001,
+  "high": 3.6666666666666656,
+  "auroc": 0.8253652094429048,
+  "runs": [
+   82.0,
+   80.0,
+   83.0
+  ]
+ },
+ "accuracy/mistral/rerank/restricted/all_items": {
+  "mean": 81.16666666666667,
+  "sd": 0.5773502691896257,
+  "gain": -0.3333333333333337,
+  "low": -3.0,
+  "high": 2.333333333333333,
+  "auroc": 0.75722328162979,
+  "runs": [
+   81.5,
+   80.5,
+   81.5
+  ]
+ },
+ "accuracy/mistral/rerank/restricted/outside_dev": {
+  "mean": 83.0,
+  "sd": 1.0,
+  "gain": 0.9999999999999996,
+  "low": -1.6666666666666674,
+  "high": 4.333333333333332,
+  "auroc": 0.8067998191783325,
+  "runs": [
+   82.0,
+   84.0,
+   83.0
+  ]
+ },
+ "accuracy/mistral/cited/restricted/all_items": {
+  "mean": 84.0,
+  "sd": null,
+  "gain": 2.5,
+  "low": 0.0,
+  "high": 5.0,
+  "auroc": 0.7079613095238095,
+  "runs": [
+   84.0
+  ]
+ },
+ "accuracy/mistral/cited/restricted/outside_dev": {
+  "mean": 85.0,
+  "sd": null,
+  "gain": 3.0,
+  "low": 0.0,
+  "high": 7.0,
+  "auroc": 0.7929411764705883,
+  "runs": [
+   85.0
+  ]
+ },
+ "accuracy/mistral/bm25_multi/restricted/all_items": {
+  "mean": 82.0,
+  "sd": 1.8027756377319946,
+  "gain": 0.4999999999999993,
+  "low": -2.5000000000000004,
+  "high": 3.666666666666666,
+  "auroc": 0.7333399353889624,
+  "runs": [
+   82.5,
+   83.5,
+   80.0
+  ]
+ },
+ "accuracy/mistral/bm25_multi/restricted/outside_dev": {
+  "mean": 82.66666666666667,
+  "sd": 2.5166114784235836,
+  "gain": 0.6666666666666664,
+  "low": -2.666666666666667,
+  "high": 4.666666666666666,
+  "auroc": 0.8025459189699976,
+  "runs": [
+   83.0,
+   85.0,
+   80.0
+  ]
+ },
+ "accuracy/mistral/medcpt_multi/restricted/all_items": {
+  "mean": 82.66666666666667,
+  "sd": 1.8929694486000912,
+  "gain": 1.1666666666666663,
+  "low": -1.666666666666667,
+  "high": 4.0,
+  "auroc": 0.7411177471769603,
+  "runs": [
+   84.0,
+   83.5,
+   80.5
+  ]
+ },
+ "accuracy/mistral/medcpt_multi/restricted/outside_dev": {
+  "mean": 83.33333333333333,
+  "sd": 0.5773502691896257,
+  "gain": 1.3333333333333328,
+  "low": -2.6666666666666674,
+  "high": 5.666666666666666,
+  "auroc": 0.8162033638756707,
+  "runs": [
+   84.0,
+   83.0,
+   83.0
+  ]
+ },
+ "accuracy/mistral/cited_any/restricted/all_items": {
+  "mean": 83.0,
+  "sd": null,
+  "gain": 1.5,
+  "low": -2.0,
+  "high": 5.5,
+  "auroc": 0.7202338766832034,
+  "runs": [
+   83.0
+  ]
+ },
+ "accuracy/mistral/cited_any/restricted/outside_dev": {
+  "mean": 84.0,
+  "sd": null,
+  "gain": 2.0,
+  "low": -4.0,
+  "high": 8.0,
+  "auroc": 0.7872023809523809,
+  "runs": [
+   84.0
+  ]
+ },
+ "accuracy/mistral/bm25/no_self/all_items": {
+  "mean": 82.33333333333333,
+  "sd": 0.2886751345948129,
+  "gain": 0.8333333333333326,
+  "low": -2.166666666666667,
+  "high": 3.833333333333333,
+  "auroc": 0.73283362076045,
+  "runs": [
+   82.0,
+   82.5,
+   82.5
+  ]
+ },
+ "accuracy/mistral/bm25/no_self/outside_dev": {
+  "mean": 81.0,
+  "sd": 0.0,
+  "gain": -1.0000000000000007,
+  "low": -5.333333333333334,
+  "high": 3.3333333333333326,
+  "auroc": 0.8267273121074291,
+  "runs": [
+   81.0,
+   81.0,
+   81.0
+  ]
+ },
+ "accuracy/mistral/medcpt/no_self/all_items": {
+  "mean": 81.66666666666667,
+  "sd": 1.1547005383792517,
+  "gain": 0.1666666666666663,
+  "low": -2.5000000000000004,
+  "high": 2.833333333333333,
+  "auroc": 0.7387595714049103,
+  "runs": [
+   81.0,
+   81.0,
+   83.0
+  ]
+ },
+ "accuracy/mistral/medcpt/no_self/outside_dev": {
+  "mean": 81.33333333333333,
+  "sd": 1.5275252316519468,
+  "gain": -0.6666666666666669,
+  "low": -4.666666666666667,
+  "high": 3.333333333333333,
+  "auroc": 0.8205540982490525,
+  "runs": [
+   81.0,
+   80.0,
+   83.0
+  ]
+ },
+ "accuracy/mistral/bm25/all/all_items": {
+  "mean": 90.33333333333333,
+  "sd": 0.5773502691896257,
+  "gain": 8.833333333333332,
+  "low": 4.166666666666666,
+  "high": 13.666666666666664,
+  "auroc": 0.8301729751729751,
+  "runs": [
+   90.0,
+   90.0,
+   91.0
+  ]
+ },
+ "accuracy/mistral/bm25/all/outside_dev": {
+  "mean": 89.66666666666667,
+  "sd": 0.5773502691896257,
+  "gain": 7.666666666666668,
+  "low": 1.0,
+  "high": 14.666666666666664,
+  "auroc": 0.9239439337192147,
+  "runs": [
+   89.0,
+   90.0,
+   90.0
+  ]
+ },
+ "accuracy/mistral/medcpt/all/all_items": {
+  "mean": 90.0,
+  "sd": 0.8660254037844386,
+  "gain": 8.5,
+  "low": 3.9999999999999996,
+  "high": 13.333333333333332,
+  "auroc": 0.8432118592408199,
+  "runs": [
+   90.5,
+   90.5,
+   89.0
+  ]
+ },
+ "accuracy/mistral/medcpt/all/outside_dev": {
+  "mean": 89.33333333333333,
+  "sd": 1.1547005383792517,
+  "gain": 7.333333333333334,
+  "low": 0.9999999999999997,
+  "high": 14.0,
+  "auroc": 0.9388804713804714,
+  "runs": [
+   90.0,
+   90.0,
+   88.0
+  ]
+ },
+ "span/result/mistral/none/none": {
+  "mean": 81.5,
+  "sd": null,
+  "gain": 0.0,
+  "low": 0.0,
+  "high": 0.0,
+  "auroc": 0.752943127176256,
+  "runs": [
+   81.5
+  ]
+ },
+ "span/diff/mistral/none/none": {
+  "mean": 69.0,
+  "sd": null,
+  "gain": 0.0,
+  "low": 0.0,
+  "high": 0.0,
+  "auroc": 0.74041608228144,
+  "runs": [
+   69.0
+  ]
+ },
+ "span/whole/mistral/none/none": {
+  "mean": 81.5,
+  "sd": null,
+  "gain": 0.0,
+  "low": 0.0,
+  "high": 0.0,
+  "auroc": 0.8182722599900514,
+  "runs": [
+   81.5
+  ]
+ },
+ "k/galactica/bm25/1": {
+  "mean": 78.33333333333333,
+  "sd": 1.0408329997330665,
+  "gain": -3.166666666666667,
+  "low": -6.166666666666668,
+  "high": -0.5000000000000001,
+  "auroc": 0.7588297194813384,
+  "runs": [
+   77.5,
+   78.0,
+   79.5
+  ]
+ },
+ "k/galactica/bm25/3": {
+  "mean": 79.0,
+  "sd": 2.5,
+  "gain": -2.5000000000000004,
+  "low": -5.5,
+  "high": 0.33333333333333315,
+  "auroc": 0.7443496689171297,
+  "runs": [
+   79.0,
+   76.5,
+   81.5
+  ]
+ },
+ "k/galactica/bm25/5": {
+  "mean": 78.0,
+  "sd": 1.3228756555322954,
+  "gain": -3.5,
+  "low": -6.666666666666668,
+  "high": -0.5000000000000001,
+  "auroc": 0.7698168158610686,
+  "runs": [
+   78.5,
+   76.5,
+   79.0
+  ]
+ },
+ "k/galactica/medcpt/1": {
+  "mean": 80.5,
+  "sd": 1.0,
+  "gain": -1.0000000000000007,
+  "low": -3.333333333333334,
+  "high": 1.333333333333333,
+  "auroc": 0.7315954120841622,
+  "runs": [
+   80.5,
+   81.5,
+   79.5
+  ]
+ },
+ "k/galactica/medcpt/3": {
+  "mean": 79.83333333333333,
+  "sd": 0.2886751345948129,
+  "gain": -1.666666666666667,
+  "low": -4.000000000000001,
+  "high": 0.666666666666666,
+  "auroc": 0.7419747325126552,
+  "runs": [
+   80.0,
+   80.0,
+   79.5
+  ]
+ },
+ "k/galactica/medcpt/5": {
+  "mean": 80.83333333333333,
+  "sd": 2.081665999466133,
+  "gain": -0.6666666666666669,
+  "low": -3.004166666666664,
+  "high": 1.6666666666666665,
+  "auroc": 0.7361551624232273,
+  "runs": [
+   81.5,
+   82.5,
+   78.5
+  ]
+ },
+ "k/pythia/bm25/1": {
+  "mean": 74.66666666666667,
+  "sd": 1.1547005383792517,
+  "gain": -0.8333333333333337,
+  "low": -3.333333333333334,
+  "high": 1.4999999999999998,
+  "auroc": 0.6779929917265443,
+  "runs": [
+   74.0,
+   74.0,
+   76.0
+  ]
+ },
+ "k/pythia/bm25/3": {
+  "mean": 75.66666666666667,
+  "sd": 0.5773502691896257,
+  "gain": 0.1666666666666665,
+  "low": -2.333333333333334,
+  "high": 2.666666666666666,
+  "auroc": 0.6621542397660819,
+  "runs": [
+   76.0,
+   75.0,
+   76.0
+  ]
+ },
+ "k/pythia/bm25/5": {
+  "mean": 76.16666666666667,
+  "sd": 1.1547005383792517,
+  "gain": 0.6666666666666663,
+  "low": -2.0000000000000004,
+  "high": 3.4999999999999996,
+  "auroc": 0.6599849215956886,
+  "runs": [
+   77.5,
+   75.5,
+   75.5
+  ]
+ },
+ "k/pythia/medcpt/1": {
+  "mean": 74.66666666666667,
+  "sd": 0.7637626158259734,
+  "gain": -0.8333333333333337,
+  "low": -3.0000000000000004,
+  "high": 1.1666666666666663,
+  "auroc": 0.6772593209027965,
+  "runs": [
+   75.5,
+   74.0,
+   74.5
+  ]
+ },
+ "k/pythia/medcpt/3": {
+  "mean": 75.0,
+  "sd": 1.3228756555322954,
+  "gain": -0.5000000000000003,
+  "low": -3.333333333333334,
+  "high": 2.333333333333333,
+  "auroc": 0.6869164426151984,
+  "runs": [
+   75.5,
+   73.5,
+   76.0
+  ]
+ },
+ "k/pythia/medcpt/5": {
+  "mean": 73.66666666666667,
+  "sd": 1.0408329997330665,
+  "gain": -1.8333333333333337,
+  "low": -5.166666666666668,
+  "high": 1.333333333333333,
+  "auroc": 0.6905631838181153,
+  "runs": [
+   74.5,
+   74.0,
+   72.5
+  ]
+ },
+ "retrieval/bm25": {
+  "recall@1": [
+   0.077,
+   0.08,
+   0.062
+  ],
+  "recall@3": [
+   0.154,
+   0.175,
+   0.136
+  ],
+  "recall@5": [
+   0.195,
+   0.228,
+   0.173
+  ],
+  "mrr@100": [
+   0.426,
+   0.454,
+   0.355
+  ]
+ },
+ "retrieval/medcpt": {
+  "recall@1": [
+   0.068,
+   0.066,
+   0.066
+  ],
+  "recall@3": [
+   0.129,
+   0.126,
+   0.119
+  ],
+  "recall@5": [
+   0.167,
+   0.173,
+   0.165
+  ],
+  "mrr@100": [
+   0.38,
+   0.37,
+   0.337
+  ]
+ },
+ "retrieval/rerank": {
+  "recall@1": [
+   0.096,
+   0.092,
+   0.082
+  ],
+  "recall@3": [
+   0.198,
+   0.2,
+   0.171
+  ],
+  "recall@5": [
+   0.267,
+   0.279,
+   0.211
+  ],
+  "mrr@100": [
+   0.495,
+   0.492,
+   0.447
+  ]
+ },
+ "support/bm25/all": {
+  "mean": 84.75,
+  "sd": 1.7320508075688772,
+  "ties": [
+   25,
+   25,
+   25
+  ]
+ },
+ "support/bm25/no_self": {
+  "mean": 58.5,
+  "sd": 1.5000000000000036,
+  "ties": [
+   66,
+   66,
+   68
+  ]
+ },
+ "support/bm25/restricted": {
+  "mean": 57.583333333333336,
+  "sd": 2.0966242709015224,
+  "ties": [
+   63,
+   66,
+   64
+  ]
+ },
+ "support/medcpt/all": {
+  "mean": 86.33333333333333,
+  "sd": 0.9464847243000456,
+  "ties": [
+   26,
+   25,
+   25
+  ]
+ },
+ "support/medcpt/no_self": {
+  "mean": 59.416666666666664,
+  "sd": 0.5204164998665333,
+  "ties": [
+   66,
+   66,
+   73
+  ]
+ },
+ "support/medcpt/restricted": {
+  "mean": 57.99999999999999,
+  "sd": 0.0,
+  "ties": [
+   68,
+   64,
+   74
+  ]
+ },
+ "support/rerank/restricted": {
+  "mean": 56.083333333333336,
+  "sd": 1.1814539065631482,
+  "ties": [
+   69,
+   66,
+   74
+  ]
+ },
+ "prompted/galactica/v1": {
+  "accuracy": 50.0,
+  "answers": {
+   "A": 200
+  }
+ },
+ "prompted/galactica/v2": {
+  "accuracy": 50.0,
+  "answers": {
+   "A": 200
+  }
+ },
+ "prompted/galactica/v3": {
+  "accuracy": 43.0,
+  "answers": {
+   "A": 139,
+   "None": 38,
+   "B": 23
+  }
+ },
+ "prompted/pythia/v1": {
+  "accuracy": 50.0,
+  "answers": {
+   "A": 200
+  }
+ },
+ "prompted/pythia/v2": {
+  "accuracy": 51.0,
+  "answers": {
+   "A": 176,
+   "B": 24
+  }
+ },
+ "prompted/pythia/v3": {
+  "accuracy": 46.0,
+  "answers": {
+   "A": 126,
+   "None": 37,
+   "B": 37
+  }
+ },
+ "prompted/mistral/v1": {
+  "accuracy": 50.0,
+  "answers": {
+   "A": 200
+  }
+ },
+ "prompted/mistral/v2": {
+  "accuracy": 51.0,
+  "answers": {
+   "B": 192,
+   "A": 8
+  }
+ },
+ "prompted/mistral/v3": {
+  "accuracy": 50.5,
+  "answers": {
+   "A": 187,
+   "B": 13
+  }
+ },
+ "mcnemar/restricted": {
+  "tests": 42,
+  "below_0.05": 3.0,
+  "smallest_holm": 0.54345703125
+ },
+ "errors/direction": {
+  "items": 130.0,
+  "galactica/none": 19.0,
+  "galactica/medcpt": 19.0,
+  "pythia/none": 27.0,
+  "pythia/medcpt": 30.0
+ },
+ "errors/region": {
+  "items": 28.0,
+  "galactica/none": 9.0,
+  "galactica/medcpt": 7.0,
+  "pythia/none": 8.0,
+  "pythia/medcpt": 8.0
+ },
+ "errors/cell_molecule": {
+  "items": 15.0,
+  "galactica/none": 1.0,
+  "galactica/medcpt": 1.0,
+  "pythia/none": 5.0,
+  "pythia/medcpt": 4.0
+ },
+ "errors/time": {
+  "items": 15.0,
+  "galactica/none": 4.0,
+  "galactica/medcpt": 4.0,
+  "pythia/none": 6.0,
+  "pythia/medcpt": 6.0
+ },
+ "errors/other": {
+  "items": 12.0,
+  "galactica/none": 4.0,
+  "galactica/medcpt": 4.0,
+  "pythia/none": 3.0,
+  "pythia/medcpt": 4.0
+ },
+ "errors/all": {
+  "items": 200.0,
+  "galactica/none": 37.0,
+  "galactica/medcpt": 35.0,
+  "pythia/none": 49.0,
+  "pythia/medcpt": 52.0
+ },
+ "errors/overlap": {
+  "both": 23.0,
+  "galactica_only": 12.0,
+  "pythia_only": 29.0
+ },
+ "errors/changed/galactica": {
+  "fixed": 4.0,
+  "broken": 2.0,
+  "kept": 33.0
+ },
+ "errors/direction_vs_rest/galactica": {
+  "fisher_p": 0.1726201073912329
+ },
+ "errors/changed/pythia": {
+  "fixed": 5.0,
+  "broken": 8.0,
+  "kept": 44.0
+ },
+ "errors/direction_vs_rest/pythia": {
+  "fisher_p": 0.23723027311001466
+ },
+ "margin/galactica/restricted": {
+  "changed": 6.0,
+  "fixed": 4.0,
+  "r": 0.9806682590871997
+ },
+ "margin/galactica/all": {
+  "changed": 32.0,
+  "fixed": 29.0,
+  "r": 0.47300756175118025
+ },
+ "quintiles/galactica/none": [
+  62.5,
+  70.0,
+  85.0,
+  92.5,
+  97.5
+ ],
+ "quintiles/galactica/restricted": [
+  61.7,
+  72.5,
+  83.3,
+  89.2,
+  97.5
+ ],
+ "quintiles/galactica/all": [
+  76.7,
+  94.2,
+  100.0,
+  100.0,
+  100.0
+ ],
+ "margin/pythia/restricted": {
+  "changed": 13.0,
+  "fixed": 5.0,
+  "r": 0.9823372168336677
+ },
+ "margin/pythia/all": {
+  "changed": 31.0,
+  "fixed": 30.0,
+  "r": 0.46525773033394363
+ },
+ "quintiles/pythia/none": [
+  57.5,
+  70.0,
+  72.5,
+  95.0,
+  82.5
+ ],
+ "quintiles/pythia/restricted": [
+  53.3,
+  60.0,
+  82.5,
+  90.8,
+  81.7
+ ],
+ "quintiles/pythia/all": [
+  59.2,
+  93.3,
+  98.3,
+  95.8,
+  100.0
+ ],
+ "token/galactica/restricted/original": {
+  "at_change": -0.07133999999999999,
+  "low": -0.1386427875,
+  "high": -0.0032765125000000284,
+  "before": -0.010390052631578953,
+  "after": -0.0026176031606672486,
+  "items": 200.0
+ },
+ "token/galactica/restricted/altered": {
+  "at_change": -0.06973899999999997,
+  "low": -0.14112962499999998,
+  "high": -0.00011603749999997597,
+  "before": -0.012309614368726894,
+  "after": -0.0010854633289415878,
+  "items": 200.0
+ },
+ "token/galactica/all/original": {
+  "at_change": 2.1940885,
+  "low": 1.8255136749999998,
+  "high": 2.5863420749999997,
+  "before": 1.368852736842105,
+  "after": 1.2085299824407376,
+  "items": 200.0
+ },
+ "token/galactica/all/altered": {
+  "at_change": -3.5036585,
+  "low": -4.000949550000003,
+  "high": -2.9961126125,
+  "before": 1.3977969889064976,
+  "after": 1.095722178304787,
+  "items": 200.0
+ },
+ "token/pythia/restricted/original": {
+  "at_change": -0.04324399999999999,
+  "low": -0.10813146249999998,
+  "high": 0.02727716249999999,
+  "before": 0.008440438871473352,
+  "after": -0.013856700130947185,
+  "items": 200.0
+ },
+ "token/pythia/restricted/altered": {
+  "at_change": -0.04520500000000002,
+  "low": -0.10424503749999998,
+  "high": 0.019835362499999964,
+  "before": 0.005205293501048215,
+  "after": -0.010780437636761493,
+  "items": 200.0
+ },
+ "token/pythia/all/original": {
+  "at_change": 2.315007,
+  "low": 1.9461619250000013,
+  "high": 2.7008258249999986,
+  "before": 1.2875321316614419,
+  "after": 1.216626975120035,
+  "items": 200.0
+ },
+ "token/pythia/all/altered": {
+  "at_change": -3.6868680000000005,
+  "low": -4.2201520000000015,
+  "high": -3.0980734624999995,
+  "before": 1.3041843815513625,
+  "after": 1.120558818380744,
+  "items": 200.0
+ }
+}

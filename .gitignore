@@ -15,7 +15,5 @@ models/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-# LaTeX build files
-*.aux
-*.log
-*.out
+# contains abstracts; written by error_sheet.py
+outputs/error_sheet.csv

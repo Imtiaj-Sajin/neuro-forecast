@@ -1,5 +1,5 @@
 """
-Data preparation for CSC5515 G24 project
+Data preparation
 Time-Restricted Evidence Retrieval for Predicting Neuroscience Experimental Results with LLMs
 
 Steps

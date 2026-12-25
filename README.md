@@ -1,8 +1,5 @@
 # Time-Restricted Evidence Retrieval for Predicting Neuroscience Experimental Results with LLMs
 
-CSC5515 Natural Language Processing, Fall 2026-27, American International University-Bangladesh
-Group G24 (individual project) · Md. Imtiaj Alam Sajin (26-94090-2) · Project type C (retrieval-augmented generation)
-
 ## Overview
 
 BrainBench gives a language model two versions of a 2023 *Journal of Neuroscience* abstract that differ only in their results, and asks it to identify the published one. Existing models decide from parametric knowledge alone. This project adds retrieval of prior literature, restricted to papers published before each test article, and scores only the result-sentence tokens conditioned on the retrieved abstracts and the background text.
@@ -12,8 +9,6 @@ Research questions:
 1. Does conditioning on time-restricted prior abstracts improve accuracy compared with scoring without retrieval?
 2. How does the effect depend on the retriever, the number of retrieved abstracts and the retrieval quality?
 3. How much would accuracy be inflated if the time restriction were removed, and how much of this comes from retrieving the test article itself?
-
-The full plan is in `docs/proposal/CSC5515_G24_Proposal.pdf`.
 
 ## Repository structure
 
@@ -34,22 +29,22 @@ error_batches.py         blinded batches for labelling errors
 expand_corpus.py         19 more journals and cited papers from any journal
 controls.py              random and cited papers as control contexts
 token_scores.py          log-probability of every result token
-paper_tables.py          all tables of the report
-figure_method.py         Figure 1 of the report
-figure_results.py        Figures 2 and 3 of the report
+analysis.py              all detailed test-set numbers from the saved runs
 quantise.py              saves a 4-bit copy of a model
 config.json, prompts/    settings and prompt templates
 tests/                   checks of the core functions
 requirements.txt
 data/raw/                BrainBench CSV files (downloaded, not committed)
 data/processed/          cleaned test/dev sets, corpus, relevance labels (generated, not committed)
-outputs/                 results tables and statistics
-docs/proposal/           initial and final proposal (PDF and LaTeX)
-docs/feedback/           instructor feedback on the proposals
-docs/report/             report (LaTeX, bibliography, tables, figures, PDF)
-docs/work_log.md         when each step was done
-research/                topic selection, dataset checks, related work and design notes
+outputs/                 saved runs, labels, result tables and statistics
 ```
+
+## Reproduce
+
+There are two ways to reproduce the results.
+
+- **From the saved runs, without a GPU:** follow *Setup*, *Data preparation* and *Results from the saved runs*. The scores of every item are in `outputs/runs/`.
+- **From scratch:** also follow *Model runs*. This needs a CUDA GPU with about 8 GB of memory.
 
 ## Setup
 
@@ -72,26 +67,39 @@ python prepare_data.py refs
 
 Outputs are written to `data/processed/`.
 
-## Experiments
+## Results from the saved runs
 
 ```
 python tests/test_core.py                 # checks of BM25, the date filter and the result spans
 python retrieval.py bm25
 python retrieval.py medcpt
-python rerank.py                          # after retrieval.py medcpt
-python scoring.py --model galactica --split dev --k 0 1 3 5 --retriever bm25 medcpt --query Q1 Q2 Q3
-python prompted.py --model galactica --split dev
-python evaluate.py --split dev            # all tables, from the saved runs
-python retrieval_quality.py --split dev
-python controls.py                        # then scoring.py with --retriever random or cited
-python expand_corpus.py refs              # then journals, then rank; scoring.py with --retriever cited_any, bm25_multi or medcpt_multi
-python token_scores.py --model galactica --model_path PATH_TO_4BIT_MODEL
-python paper_tables.py                    # report tables, after evaluate.py and retrieval_quality.py with --split test
-python figure_method.py
-python figure_results.py
+python rerank.py
+python expand_corpus.py refs              # cited papers from any journal
+python expand_corpus.py journals          # 19 more journals
+python expand_corpus.py rank
+python controls.py                        # random and cited papers
+python evaluate.py --split test           # accuracy, retrieval and baseline tables
+python retrieval_quality.py --split test
+python relevance_analysis.py
+python change_type_analysis.py
+python analysis.py                        # all detailed numbers, written to outputs/analysis.json
 ```
 
-Settings are in `config.json` and prompts in `prompts/`. Scoring runs are saved per item in `outputs/runs/`, and an interrupted run continues where it stopped. `--model_path` loads a local copy of a model. PyTorch needs a CUDA build.
+## Model runs
+
+Do the retrieval steps above first. Delete or move `outputs/runs/` to score from scratch; an interrupted run continues where it stopped. Repeat the commands with `--model pythia` and `--model mistral`. `--model_path` loads a local copy of a model.
+
+```
+python quantise.py --source facebook/galactica-6.7b --target models/galactica-4bit      # optional, loads faster
+
+python scoring.py --model galactica --split test --k 0
+python scoring.py --model galactica --split test --k 1 3 5 --retriever bm25 medcpt --query Q1 Q2 Q3
+python scoring.py --model galactica --split test --k 5 --retriever bm25 medcpt --query Q1 Q2 Q3 --condition no_self all
+python scoring.py --model galactica --split test --k 5 --retriever rerank random bm25_multi medcpt_multi --query Q1 Q2 Q3
+python scoring.py --model galactica --split test --k 5 --retriever cited cited_any --query Q2
+python prompted.py --model galactica --split test
+python token_scores.py --model galactica --model_path models/galactica-4bit
+```
 
 ## Results
 
@@ -115,13 +123,11 @@ Test accuracy (%) with five retrieved abstracts, mean over the three query varia
 
 Retrieved earlier abstracts do not reliably improve accuracy, with one journal or with 20, and random ones do about as well. The large rise with all documents comes from the test article itself. Later papers are seldom retrieved, so their effect is not well tested.
 
-## Changes from the proposal
+## Notes
 
-- Pythia-6.9B replaces Llama-2-7B, whose weights need manual approval. Pythia was trained on the Pile (released in December 2020), before any test article was published. Llama-2-7B is still reported in the released baselines below.
-
-- Mistral-7B-v0.1, two control contexts, a corpus of 20 journals and token-level scores were added. BrainGPT was not run.
-- All 100 development articles are also in the test set (with other altered versions, except 8 items), so the development set is not independent. The main results are also reported on the 100 test items outside it, and errors are pooled over the two models on the test set only.
-- Relevance and error categories are first labelled by a language model (`outputs/relevance_llm.csv`); the author labelled 101 relevance pairs and 100 types of change as a check (`outputs/relevance_human.csv`, `outputs/change_types_human.csv`).
+- All 100 development articles are also in the test set, with other altered versions except for 8 items. `analysis.py` therefore also reports accuracy on the 100 test items outside the development set.
+- Mistral-7B-v0.1 was released after the test articles were published and may have seen them.
+- The labels in `outputs/relevance_llm.csv` and `outputs/change_types_llm.csv` were made by a language model (Claude Opus 5.6). The author labelled 101 relevance pairs and 100 types of change as a check (`outputs/relevance_human.csv`, `outputs/change_types_human.csv`).
 
 ## Released baselines
 
@@ -136,20 +142,6 @@ python released_baselines.py --brainbench_dir brainbench_experiments
 | Galactica-6.7B | 83.0 | 34 |
 | Mistral-7B-v0.1 (possibly contaminated) | 83.0 | 34 |
 | BrainGPT, Mistral-7B-v0.1 with LoRA (possibly contaminated) | 86.0 | 28 |
-
-## Progress
-
-| Week | Task | Status |
-|---|---|---|
-| 4 | Initial proposal | Submitted 4 Nov; topic approved |
-| 6 | Final proposal; data cleaning script; released baselines | Done |
-| 6 | PubMed corpus and cited-reference download | Done (16,545 abstracts) |
-| 7 | BM25 and MedCPT indexes with date filtering; zero-shot and BM25 baselines on the development set | Done |
-| 8 | Result-token scoring with retrieved context; choice of k on the development set | Done |
-| 9-10 | Test runs, query variants, leakage conditions, ablations, retrieval quality, calibration | Done |
-| 11 | Relevance and change-type labels; error analysis; code package | LLM labels done; human check of both done; evidence labels open |
-| 12 | Control contexts, third model, token-level analysis | Done |
-| 12 | Final report | Third draft |
 
 ## Licences
 
