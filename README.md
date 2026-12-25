@@ -28,6 +28,7 @@ evaluate.py              result tables from the saved runs
 retrieval_quality.py     relation between cited-reference recall and accuracy
 relevance_sheet.py       sheet for the hand-judged relevance
 relevance_analysis.py    summary of the relevance labels
+change_type_analysis.py  agreement on the type of change
 error_sheet.py           sheet for the hand categorisation of errors
 error_batches.py         blinded batches for labelling errors
 expand_corpus.py         19 more journals and cited papers from any journal
@@ -120,7 +121,7 @@ Retrieved earlier abstracts do not reliably improve accuracy, with one journal o
 
 - Mistral-7B-v0.1, two control contexts, a corpus of 20 journals and token-level scores were added. BrainGPT was not run.
 - All 100 development articles are also in the test set (with other altered versions, except 8 items), so the development set is not independent. The main results are also reported on the 100 test items outside it, and errors are pooled over the two models on the test set only.
-- Relevance and error categories are first labelled by a language model (`outputs/relevance_llm.csv`); the author scored 49 pairs as a check (`outputs/relevance_human.csv`); further human labels are future work.
+- Relevance and error categories are first labelled by a language model (`outputs/relevance_llm.csv`); the author labelled 101 relevance pairs and 100 types of change as a check (`outputs/relevance_human.csv`, `outputs/change_types_human.csv`).
 
 ## Released baselines
 
@@ -146,7 +147,7 @@ python released_baselines.py --brainbench_dir brainbench_experiments
 | 7 | BM25 and MedCPT indexes with date filtering; zero-shot and BM25 baselines on the development set | Done |
 | 8 | Result-token scoring with retrieved context; choice of k on the development set | Done |
 | 9-10 | Test runs, query variants, leakage conditions, ablations, retrieval quality, calibration | Done |
-| 11 | Relevance and change-type labels; error analysis; code package | LLM labels done; small human check of relevance done; full human labels and evidence labels open |
+| 11 | Relevance and change-type labels; error analysis; code package | LLM labels done; human check of both done; evidence labels open |
 | 12 | Control contexts, third model, token-level analysis | Done |
 | 12 | Final report | Third draft |
 
